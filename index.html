@@ -550,7 +550,14 @@ footer a:hover{color:#fff}
   .contact-form-area{padding:24px}
 }
 </style>
-</head>
+<style>.aw-list{list-style:none;padding:0;margin:0;counter-reset:aw;font-size:.95rem}
+.aw-list>li{counter-increment:aw;position:relative;padding:12px 0 12px 40px;border-bottom:1px solid rgba(128,128,128,.18);color:var(--muted);line-height:1.65}
+.aw-list>li::before{content:counter(aw);position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);font-size:.78rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.aw-list strong{color:var(--text)}#awards{background:var(--bg);transition:background .35s}
+.aw-list ul{list-style:none;padding:6px 0 0;margin:0}
+.aw-list ul li{position:relative;padding-left:18px;margin:3px 0}
+.aw-list ul li::before{content:"→";position:absolute;left:0;color:var(--gold);font-size:.75rem;top:3px}
+.aw-list a{color:var(--gold);text-decoration:none;border-bottom:1px dotted currentColor}</style></head>
 <body>
 
 <!-- ── NAV ─────────────────────────────────────────────────────── -->
@@ -563,6 +570,7 @@ footer a:hover{color:#fff}
       <li><a href="#teaching">Teaching</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#skills">Skills</a></li>
+      <li><a href="#awards">Awards</a></li>
       <li><a href="#contact">Contact</a></li>
       <li>
         <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
@@ -589,6 +597,7 @@ footer a:hover{color:#fff}
   <a href="#teaching" onclick="closeMenu()">Teaching</a>
   <a href="#experience" onclick="closeMenu()">Experience</a>
   <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#awards" onclick="closeMenu()">Awards</a>
   <a href="#contact" onclick="closeMenu()">Contact</a>
 </div>
 
@@ -1008,14 +1017,29 @@ footer a:hover{color:#fff}
       <dt>Languages</dt>
       <dd>English (fluent), Gurune/Frafra (native), Dagbani and Twi (very good), French and Japanese (basic).</dd>
     </dl>
-    <details class="block">
-      <summary>Awards, certificates and service</summary>
-      <div class="more"><ul>
-        <li><strong>MEXT Scholarship</strong>, Government of Japan, for doctoral study at the University of Tokyo. <strong>ATT-IFDC Exceptional Scholarship</strong>, International Fertilizer Development Center, for MPhil research (2018).</li>
-        <li><strong>FAO eLearning Academy badges (2026):</strong> <a href="https://elearning.fao.org/badges/badge.php?hash=1d4311f88167b926ea55467c541273860091d40d" target="_blank" rel="noopener">SDG Indicator 2.1.2 (FIES)</a>, <a href="https://elearning.fao.org/badges/badge.php?hash=424d58cce6f67ecc757f78f0d3b582701f7b4d97" target="_blank" rel="noopener">RIMA resilience measurement</a>, <a href="https://elearning.fao.org/badges/badge.php?hash=e559be992f2f205931adc44a6353fc1791a80b67" target="_blank" rel="noopener">Theory-Based Impact Evaluation</a>.</li>
-        <li><strong>Referee</strong> for <em>Journal of Agriculture and Food Research</em> and <em>Sustainable Futures</em>. Member, African Association of Agricultural Economists and Ghana Association of Agricultural Economists.</li>
-      </ul></div>
-    </details>
+  </div>
+</section>
+
+<!-- ── AWARDS ───────────────────────────────────────────────────── -->
+<section id="awards">
+  <div class="narrow">
+    <div class="section-label">Recognition</div>
+    <h2 class="section-title">Awards, certificates and service</h2>
+    <div class="section-divider"></div>
+    <ol class="aw-list">
+      <li><strong>MEXT Scholarship</strong>, Government of Japan, for doctoral study at the University of Tokyo.</li>
+      <li><strong>ATT-IFDC Exceptional Scholarship</strong>, International Fertilizer Development Center, for MPhil research.</li>
+      <li><strong>FAO eLearning Academy badges</strong> (passed graded quizzes; verify at <a href="https://elearning.fao.org" target="_blank" rel="noopener">elearning.fao.org</a>):
+        <ul>
+          <li><a href="https://elearning.fao.org/badges/badge.php?hash=1d4311f88167b926ea55467c541273860091d40d" target="_blank" rel="noopener">SDG Indicator 2.1.2, Using the Food Insecurity Experience Scale (FIES)</a></li>
+          <li><a href="https://elearning.fao.org/badges/badge.php?hash=424d58cce6f67ecc757f78f0d3b582701f7b4d97" target="_blank" rel="noopener">Understanding RIMA, the Resilience Index Measurement and Analysis</a></li>
+          <li><a href="https://elearning.fao.org/badges/badge.php?hash=e559be992f2f205931adc44a6353fc1791a80b67" target="_blank" rel="noopener">Theory-Based Impact Evaluation for Rural Poverty Reduction</a></li>
+        </ul>
+      </li>
+      <li><strong>FAO eLearning Academy course</strong> (no badge): M&amp;E Plan for Food Security and Agriculture Programs.</li>
+      <li><strong>Other training:</strong> Project Management Research Institute of Ghana; AfricaLead (food and nutrition security); IFPRI (CAPI and field research); Innovations for Poverty Action (SurveyCTO, research ethics); Ghana Statistical Service (trainer of trainers, 2020).</li>
+      <li><strong>Referee</strong> for <em>Journal of Agriculture and Food Research</em> and <em>Sustainable Futures</em>. Member, African Association of Agricultural Economists and Ghana Association of Agricultural Economists.</li>
+    </ol>
   </div>
 </section>
 
