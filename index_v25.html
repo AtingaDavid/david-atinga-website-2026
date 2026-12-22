@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta name="description" content="David Atinga — Applied Economist · Agricultural, Development & Environmental Economics · Impact Evaluation · M&E Specialist "/>
+<meta name="keywords" content="David Atinga, agricultural economist, development economics, impact evaluation, food security, Ghana, Africa, M&E consultant"/>
+<meta property="og:title" content="David Atinga | Applied Economist"/>
+<meta property="og:description" content="Applied Economist specialising in agricultural economics, climate-agriculture linkages, food security and impact evaluation across Sub-Saharan Africa."/>
+<meta property="og:url" content="https://davidatinga.netlify.app/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="https://davidatinga.netlify.app/og-image.png"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="1200"/>
+<meta property="twitter:card" content="summary_large_image"/>
+<meta property="twitter:title" content="David Atinga | Applied Economist"/>
+<meta property="twitter:description" content="Applied Economist specialising in agricultural economics, climate-agriculture linkages, food security and impact evaluation across Sub-Saharan Africa."/>
+<meta property="twitter:image" content="https://davidatinga.netlify.app/og-image.png"/>
+<title>David Atinga | Applied Economist</title>
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-B32FW2WLLG"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-B32FW2WLLG');
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..60,200..800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+
+<style>
+/* ── LIGHT MODE ─────────────────────────────────────────────────── */
+:root,
+[data-theme="light"] {
+  --bg:      #F7F4EE;
+  --bg2:     #FFFFFF;
+  --cream:   #EDE9DF;
+  --warm:    #D9D2C3;
+  --forest:  #1D4A35;
+  --forest2: #2A6349;
+  --sage:    #4E7A63;
+  --gold:    #C4882A;
+  --text:    #1A1A18;
+  --muted:   #5A5A52;
+  --light:   #8A8A80;
+  --white:   #FFFFFF;
+  --nav-bg:  rgba(247,244,238,.94);
+  --nav-bdr: #D9D2C3;
+  --card-bg: #FFFFFF;
+  --card-bdr:#D9D2C3;
+  --input-bg:#F7F4EE;
+  --footer-bg:#1A1A18;
+  --footer-text:rgba(255,255,255,.4);
+  --hero-panel:#1D4A35;
+  --pill-bg: #EDE9DF;
+  --pill-c:  #1D4A35;
+  --skills-section-bg:#1D4A35;
+  --award-bg:#F7F4EE;
+  --shadow:  0 4px 24px rgba(0,0,0,.07);
+  --toggle-bg:#D9D2C3;
+  --toggle-knob:#1D4A35;
+}
+
+[data-theme="dark"] {
+  --bg:      #111113;
+  --bg2:     #111113;
+  --cream:   #1A1A1E;
+  --warm:    #242428;
+  --forest:  #6DBF8A;
+  --forest2: #85D4A0;
+  --sage:    #7DBFA0;
+  --gold:    #E0A84A;
+  --text:    #EEEEF0;
+  --muted:   #9898A6;
+  --light:   #60606E;
+  --white:   #EEEEF0;
+  --nav-bg:  rgba(17,17,19,.97);
+  --nav-bdr: #242428;
+  --card-bg: #1A1A1E;
+  --card-bdr:#242428;
+  --input-bg:#111113;
+  --footer-bg:#080809;
+  --footer-text:rgba(238,238,240,.35);
+  --hero-panel:#111113;
+  --pill-bg: #1A1A1E;
+  --pill-c:  #7DBFA0;
+  --skills-section-bg:#111113;
+  --award-bg:#1A1A1E;
+  --shadow:  0 4px 28px rgba(0,0,0,.5);
+  --toggle-bg:#242428;
+  --toggle-knob:#E0A84A;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'DM Sans',system-ui,sans-serif;
+  font-weight:300;
+  line-height:1.7;
+  overflow-x:hidden;
+  transition:background .35s ease, color .35s ease;
+}
+
+::-webkit-scrollbar{width:6px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--sage);border-radius:3px}
+::selection{background:var(--forest);color:#fff}
+
+/* ── NAV ─────────────────────────────────────────────────────────── */
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:100;
+  height:64px;
+  background:var(--nav-bg);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--nav-bdr);
+  display:flex;align-items:center;
+  transition:background .35s ease, border-color .35s ease;
+}
+.nav-inner{
+  max-width:1140px;margin:0 auto;padding:0 32px;
+  display:flex;align-items:center;justify-content:space-between;
+  width:100%;
+}
+.nav-brand{
+  font-family:'Bricolage Grotesque',sans-serif;font-size:1.15rem;
+  color:var(--forest);text-decoration:none;letter-spacing:.01em;
+  transition:color .2s;
+}
+.nav-links{display:flex;gap:28px;list-style:none;align-items:center}
+.nav-links a{
+  font-size:.82rem;font-weight:500;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--muted);
+  text-decoration:none;transition:color .2s;
+}
+.nav-links a:hover{color:var(--forest)}
+
+.theme-toggle{
+  display:flex;align-items:center;gap:8px;
+  cursor:pointer;padding:4px;
+  background:none;border:none;
+  font-size:.75rem;font-family:'JetBrains Mono',monospace;
+  color:var(--muted);letter-spacing:.06em;
+  text-transform:uppercase;transition:color .2s;
+}
+.theme-toggle:hover{color:var(--forest)}
+.toggle-track{
+  width:36px;height:20px;border-radius:10px;
+  background:var(--toggle-bg);position:relative;
+  transition:background .3s;flex-shrink:0;
+}
+.toggle-knob{
+  position:absolute;top:3px;left:3px;
+  width:14px;height:14px;border-radius:50%;
+  background:var(--toggle-knob);
+  transition:transform .3s, background .3s;
+}
+[data-theme="dark"] .toggle-knob{transform:translateX(16px)}
+.toggle-icon{font-size:.9rem}
+
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;background:none;border:none}
+.hamburger span{width:22px;height:2px;background:var(--forest);transition:.3s;display:block}
+.mobile-menu{
+  display:none;position:fixed;top:64px;left:0;right:0;z-index:99;
+  background:var(--bg);border-bottom:1px solid var(--warm);
+  padding:24px 32px;flex-direction:column;gap:20px;
+  transition:background .35s;
+}
+.mobile-menu a{
+  font-size:1rem;font-weight:500;color:var(--text);text-decoration:none;
+  letter-spacing:.04em;padding:8px 0;border-bottom:1px solid var(--cream);
+}
+.mobile-menu.open{display:flex}
+
+/* ── HERO — L1 Portrait Centre ───────────────────────────────────── */
+#hero{
+  min-height:100vh;
+  display:grid;grid-template-columns:45fr 55fr;
+  padding-top:64px;overflow:hidden;position:relative;
+}
+.hero-left{
+  display:flex;flex-direction:column;justify-content:center;
+  padding:80px 64px 80px 52px;position:relative;z-index:2;
+}
+.hero-tag{
+  font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold);
+  margin-bottom:20px;
+  opacity:0;animation:fadeUp .6s .1s cubic-bezier(.4,0,.2,1) forwards;
+}
+.hero-name{
+  font-family:'Bricolage Grotesque',sans-serif;
+  font-size:clamp(2.8rem,4.5vw,4.4rem);
+  line-height:1.05;color:var(--forest);
+  margin-bottom:16px;
+  opacity:0;animation:fadeUp .7s .2s cubic-bezier(.4,0,.2,1) forwards;
+}
+.hero-name em{font-style:italic;color:var(--sage)}
+.hero-title{
+  font-size:1rem;font-weight:400;color:var(--muted);
+  margin-bottom:28px;line-height:1.5;
+  opacity:0;animation:fadeUp .7s .3s cubic-bezier(.4,0,.2,1) forwards;
+}
+.hero-desc{
+  font-size:.95rem;color:var(--muted);max-width:460px;
+  line-height:1.8;margin-bottom:40px;
+  opacity:0;animation:fadeUp .7s .4s cubic-bezier(.4,0,.2,1) forwards;
+}
+.hero-badges{
+  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px;
+  opacity:0;animation:fadeUp .7s .5s cubic-bezier(.4,0,.2,1) forwards;
+}
+.badge{
+  font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;
+  padding:4px 12px;border-radius:100px;
+  border:1px solid var(--warm);color:var(--muted);
+  background:var(--cream);
+  transition:background .35s,border-color .35s,color .35s;
+}
+.hero-actions{
+  display:flex;gap:16px;flex-wrap:wrap;
+  opacity:0;animation:fadeUp .7s .6s cubic-bezier(.4,0,.2,1) forwards;
+}
+.btn-primary{
+  display:inline-flex;align-items:center;gap:8px;
+  background:var(--forest);color:#fff;
+  padding:13px 28px;border-radius:4px;
+  font-size:.85rem;font-weight:500;letter-spacing:.04em;
+  text-decoration:none;transition:background .25s,transform .2s;
+}
+.btn-primary:hover{background:var(--forest2);transform:translateY(-1px)}
+.btn-outline{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1.5px solid var(--forest);color:var(--forest);
+  padding:12px 24px;border-radius:4px;
+  font-size:.85rem;font-weight:500;letter-spacing:.04em;
+  text-decoration:none;transition:all .25s;
+}
+.btn-outline:hover{background:var(--forest);color:#fff;transform:translateY(-1px)}
+
+/* ── HERO-LEFT new class system ─────────────────────────────────── */
+.rule10{width:48px;height:3px;background:var(--gold);border-radius:2px;margin:14px 0 18px;
+  opacity:0;animation:fadeUp .6s .28s cubic-bezier(.4,0,.2,1) forwards}
+.sub{font-size:1rem;font-weight:400;color:var(--muted);line-height:1.5;margin-bottom:24px;
+  opacity:0;animation:fadeUp .7s .3s cubic-bezier(.4,0,.2,1) forwards}
+.desc{font-size:.95rem;color:var(--muted);max-width:460px;line-height:1.8;margin-bottom:32px;
+  opacity:0;animation:fadeUp .7s .38s cubic-bezier(.4,0,.2,1) forwards}
+.creds{display:flex;flex-direction:column;gap:8px;
+  opacity:0;animation:fadeUp .7s .45s cubic-bezier(.4,0,.2,1) forwards}
+.crow{display:flex;align-items:center;gap:12px}
+.ck{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.1em;
+  text-transform:uppercase;color:var(--gold);min-width:44px;flex-shrink:0}
+.cv{font-size:.82rem;color:var(--muted)}
+.acts{display:flex;gap:12px;flex-wrap:wrap;
+  opacity:0;animation:fadeUp .7s .55s cubic-bezier(.4,0,.2,1) forwards}
+.btn-p{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;
+  padding:13px 28px;border-radius:4px;font-size:.85rem;font-weight:500;letter-spacing:.04em;
+  text-decoration:none;transition:background .25s,transform .2s}
+.btn-p:hover{background:var(--forest2);transform:translateY(-1px)}
+.btn-o{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--forest);
+  color:var(--forest);padding:12px 24px;border-radius:4px;font-size:.85rem;font-weight:500;
+  letter-spacing:.04em;text-decoration:none;transition:all .25s}
+.btn-o:hover{background:var(--forest);color:#fff;transform:translateY(-1px)}
+.btn-g{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--gold);
+  color:var(--gold);padding:12px 24px;border-radius:4px;font-size:.85rem;font-weight:500;
+  letter-spacing:.04em;text-decoration:none;transition:all .25s}
+.btn-g:hover{background:var(--gold);color:#fff;transform:translateY(-1px)}
+
+/* Right panel — forest background, centred column layout */
+.hero-right{
+  background:var(--hero-panel);
+  display:flex;flex-direction:column;align-items:center;
+  padding:52px 36px 44px;position:relative;overflow:hidden;
+  transition:background .35s;
+  gap:0;
+}
+.hero-right::before{
+  content:'';position:absolute;inset:0;
+  background:radial-gradient(ellipse at 50% 80%,rgba(109,191,138,.08) 0%,transparent 60%),
+             radial-gradient(ellipse at 75% 15%,rgba(224,168,74,.06) 0%,transparent 50%);
+}
+
+/* Avatar with decorative gold ring + label — L1 portrait treatment */
+.hero-avatar-wrap{
+  position:relative;z-index:1;
+  display:flex;flex-direction:column;align-items:center;
+  margin-bottom:28px;
+  opacity:0;animation:fadeIn .8s .5s cubic-bezier(.4,0,.2,1) forwards;
+}
+.hero-avatar-ring{
+  width:152px;height:152px;border-radius:50%;
+  border:2px solid rgba(196,136,42,.48);
+  display:flex;align-items:center;justify-content:center;
+}
+.hero-avatar{
+  width:136px;height:136px;border-radius:50%;
+  border:3px solid rgba(255,255,255,.2);
+  background:var(--sage);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Bricolage Grotesque',sans-serif;font-size:3rem;color:#fff;
+  box-shadow:0 16px 52px rgba(0,0,0,.38);
+  overflow:hidden;
+  /* no margin-bottom here — label handles spacing */
+}
+.hero-avatar-label{
+  font-family:'JetBrains Mono',monospace;font-size:.95rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--gold);
+  margin-top:12px;text-align:center;
+}
+
+/* Stats grid */
+.hero-stats{
+  display:grid;grid-template-columns:1fr 1fr;gap:10px;
+  position:relative;z-index:1;width:100%;max-width:300px;
+  margin-bottom:16px;
+  opacity:0;animation:fadeIn .8s .7s cubic-bezier(.4,0,.2,1) forwards;
+}
+.stat-card{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.11);
+  border-radius:7px;padding:14px 10px;text-align:center;
+  transition:background .2s;
+}
+.stat-card:hover{background:rgba(255,255,255,.11)}
+.stat-num{
+  font-family:'Bricolage Grotesque',sans-serif;font-size:1.8rem;
+  color:#fff;line-height:1;margin-bottom:4px;
+}
+.stat-label{
+  font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.1em;
+  text-transform:uppercase;color:rgba(255,255,255,.44);
+}
+
+/* Research impact box */
+.hero-impact{
+  width:100%;max-width:300px;
+  position:relative;z-index:1;border-radius:8px;overflow:hidden;
+  background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.1);
+  margin-bottom:18px;
+  opacity:0;animation:fadeIn .8s .82s cubic-bezier(.4,0,.2,1) forwards;
+}
+.hero-impact-title{
+  font-family:'JetBrains Mono',monospace;font-size:.88rem;letter-spacing:.14em;
+  text-transform:uppercase;padding:10px 12px 9px;
+  color:var(--gold);border-bottom:1px solid rgba(255,255,255,.08);
+  font-weight:600;text-align:center;
+}
+.hero-impact-row{display:grid;grid-template-columns:1fr 1fr}
+.hero-impact-plat{padding:10px 12px}
+.hero-impact-plat+.hero-impact-plat{border-left:1px solid rgba(255,255,255,.08)}
+.hero-impact-platname{
+  font-family:'JetBrains Mono',monospace;font-size:.49rem;letter-spacing:.1em;
+  text-transform:uppercase;color:rgba(255,255,255,.38);
+  margin-bottom:6px;display:flex;align-items:center;gap:4px;
+}
+.hero-impact-dot{width:5px;height:5px;border-radius:50%;display:inline-block;flex-shrink:0}
+.hero-impact-dot.rg{background:#00CCBB}
+.hero-impact-dot.gs{background:#4285F4}
+.hero-impact-metrics{display:flex;flex-direction:column;gap:3px}
+.hero-impact-pm{display:flex;align-items:baseline;gap:4px}
+.hero-impact-pm-num{font-family:'Bricolage Grotesque',sans-serif;font-size:1.1rem;color:#fff;line-height:1}
+.hero-impact-pm-lbl{font-family:'JetBrains Mono',monospace;font-size:.44rem;letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.33)}
+.hero-impact-link{
+  display:block;font-family:'JetBrains Mono',monospace;font-size:.44rem;
+  letter-spacing:.05em;text-decoration:none;margin-top:5px;padding:4px 0;
+  border-top:1px solid rgba(255,255,255,.06);color:rgba(255,255,255,.32);
+  transition:color .2s;
+}
+.hero-impact-link:hover{color:rgba(255,255,255,.62)}
+
+/* Social icons row */
+.hero-links{
+  display:flex;gap:10px;align-items:center;
+  position:relative;z-index:1;
+  opacity:0;animation:fadeIn .8s .96s cubic-bezier(.4,0,.2,1) forwards;
+}
+.hero-links a{
+  width:34px;height:34px;border-radius:50%;
+  border:1.5px solid rgba(255,255,255,.18);
+  display:flex;align-items:center;justify-content:center;
+  color:rgba(255,255,255,.5);text-decoration:none;
+  font-family:'JetBrains Mono',monospace;font-size:.6rem;font-weight:700;
+  transition:border-color .2s,color .2s,background .2s;
+}
+.hero-links a:hover{border-color:var(--gold);color:#fff;background:rgba(196,136,42,.15)}
+.hero-links a svg{width:13px;height:13px;fill:currentColor}
+
+/* ── SECTIONS (redesigned middle) ───────────────────────────────── */
+section{padding:80px 32px}
+.container{max-width:1140px;margin:0 auto}
+.narrow{max-width:860px;margin:0 auto}
+.section-label{font-family:'JetBrains Mono',monospace;font-size:.95rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.section-title{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(2rem,3.4vw,2.7rem);font-weight:700;color:var(--forest);line-height:1.15;margin-bottom:16px}
+.section-divider{width:48px;height:3px;background:var(--gold);border-radius:2px;margin:18px 0 36px}
+#about,#teaching,#skills{background:var(--bg2);transition:background .35s}
+#research,#experience{background:var(--bg);transition:background .35s}
+.lead p{font-size:1rem;color:var(--muted);line-height:1.85;margin-bottom:16px}
+.lead strong{color:var(--forest);font-weight:600}
+.sub-h{font-family:'Bricolage Grotesque',sans-serif;font-size:1.2rem;font-weight:700;letter-spacing:.01em;color:var(--gold);margin:44px 0 14px;padding-left:12px;border-left:3px solid var(--gold);line-height:1.3}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pill{font-size:.8rem;padding:5px 13px;border-radius:100px;background:var(--pill-bg);color:var(--pill-c);border:1px solid var(--warm)}
+.entry{padding:16px 0;border-bottom:1px solid var(--warm)}
+.entry:last-child{border-bottom:none}
+.e-row{display:flex;justify-content:space-between;gap:16px;align-items:baseline}
+.e-title{font-weight:500;color:var(--text);font-size:.97rem;line-height:1.5}
+.paper .e-title{font-weight:600}
+.e-date{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;color:var(--gold);white-space:nowrap}
+.e-meta{font-size:.87rem;color:var(--muted);margin-top:2px;line-height:1.6}
+.e-meta em{color:var(--sage)}
+.me{font-weight:600;color:var(--text)}
+.status{font-family:'JetBrains Mono',monospace;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold);border-radius:3px;padding:1px 6px;margin-left:8px;vertical-align:2px;white-space:nowrap}
+.e-actions{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:baseline;margin-top:6px}
+.e-link{font-family:'JetBrains Mono',monospace;font-size:.76rem;padding:6px 0;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);text-decoration:none}
+.e-link:hover{color:var(--forest)}
+details>summary{cursor:pointer;list-style:none;font-family:'JetBrains Mono',monospace;font-size:.76rem;padding:6px 0;letter-spacing:.08em;text-transform:uppercase;color:var(--sage);user-select:none;display:inline-block}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:'▸ '}
+details[open]>summary::before{content:'▾ '}
+details>summary:hover{color:var(--forest)}
+.more{font-size:.87rem;color:var(--muted);line-height:1.7;margin-top:8px;animation:fadeIn .3s ease}
+.more ul{list-style:none;padding:0}
+.more li{padding-left:18px;position:relative;margin-bottom:5px}
+.more li::before{content:'→';position:absolute;left:0;color:var(--gold);font-size:.75rem;top:2px}
+.more strong{color:var(--text);font-weight:500}
+.more a,.e-meta a{color:var(--sage)}
+details.block{margin-top:22px;padding:14px 18px;border:1px solid var(--card-bdr);border-radius:6px;background:var(--card-bg)}
+.skill-list{display:grid;grid-template-columns:170px 1fr;gap:10px 24px;font-size:.9rem}
+.skill-list dt{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);padding-top:3px}
+.skill-list dd{color:var(--muted);line-height:1.65}
+@media(max-width:600px){
+  section{padding:60px 20px}
+  .e-row{flex-direction:column;gap:2px}
+  .skill-list{grid-template-columns:1fr;gap:2px}
+  .skill-list dd{margin-bottom:12px}
+}
+/* ── CONTACT ─────────────────────────────────────────────────────── */
+#contact{background:var(--bg);transition:background .35s}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.contact-text p{font-size:.95rem;color:var(--muted);line-height:1.85;margin-bottom:20px}
+.contact-items{margin-top:32px;display:flex;flex-direction:column;gap:14px}
+.contact-item{
+  display:flex;align-items:center;gap:16px;
+  padding:16px 20px;background:var(--card-bg);
+  border-radius:6px;border:1px solid var(--card-bdr);
+  text-decoration:none;color:var(--text);
+  transition:border-color .2s,transform .2s,background .35s;
+}
+.contact-item:hover{border-color:var(--sage);transform:translateX(4px)}
+.contact-item-icon{
+  width:36px;height:36px;border-radius:50%;
+  background:var(--cream);display:flex;align-items:center;justify-content:center;
+  font-size:.9rem;flex-shrink:0;transition:background .35s;
+}
+.contact-item-label{font-family:'JetBrains Mono',monospace;font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:var(--light);margin-bottom:2px}
+.contact-item-val{font-size:.85rem;color:var(--text)}
+.open-to-block{
+  margin-top:32px;padding:24px;background:var(--card-bg);
+  border-radius:8px;border:1px solid var(--card-bdr);
+  transition:background .35s,border-color .35s;
+}
+.open-to-title{
+  font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;
+  text-transform:uppercase;color:var(--gold);margin-bottom:14px;
+}
+.open-to-list{display:flex;flex-wrap:wrap;gap:8px}
+.open-to-pill{
+  font-size:.8rem;padding:6px 14px;border-radius:100px;
+  background:var(--pill-bg);color:var(--pill-c);
+  border:1px solid var(--warm);
+  transition:background .35s,color .35s;
+}
+
+/* ── CONTACT FORM ────────────────────────────────────────────────── */
+.contact-form-area{
+  background:var(--card-bg);border-radius:10px;padding:40px;
+  border:1px solid var(--card-bdr);
+  box-shadow:var(--shadow);
+  transition:background .35s,border-color .35s;
+}
+.form-title{
+  font-family:'Bricolage Grotesque',sans-serif;font-size:1.4rem;
+  color:var(--forest);margin-bottom:24px;
+}
+.form-group{margin-bottom:20px}
+.form-group label{
+  display:block;font-family:'JetBrains Mono',monospace;font-size:.68rem;
+  letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;
+}
+.form-group input,.form-group textarea,.form-group select{
+  width:100%;padding:12px 14px;border-radius:4px;
+  border:1.5px solid var(--card-bdr);background:var(--input-bg);
+  font-family:'DM Sans',system-ui,sans-serif;font-size:.9rem;color:var(--text);
+  transition:border-color .2s,background .35s,color .35s;outline:none;
+  appearance:none;
+}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:var(--sage)}
+.form-group textarea{height:130px;resize:vertical}
+.form-btn{
+  width:100%;padding:14px;background:var(--forest);color:#fff;
+  border:none;border-radius:4px;
+  font-family:'DM Sans',system-ui,sans-serif;
+  font-size:.85rem;font-weight:500;letter-spacing:.05em;
+  cursor:pointer;transition:background .2s,transform .2s;
+}
+.form-btn:hover:not(:disabled){background:var(--forest2);transform:translateY(-1px)}
+.form-btn:disabled{opacity:.65;cursor:not-allowed;transform:none}
+.form-status{
+  display:none;margin-top:16px;padding:12px 16px;border-radius:6px;
+  font-size:.85rem;text-align:center;font-weight:500;
+}
+.form-status.success{display:block;background:rgba(29,74,53,.12);border:1px solid var(--forest);color:var(--forest)}
+.form-status.error{display:block;background:rgba(180,50,50,.1);border:1px solid #b43232;color:#b43232}
+
+/* ── FOOTER ──────────────────────────────────────────────────────── */
+footer{
+  background:var(--footer-bg);color:var(--footer-text);
+  padding:32px;text-align:center;
+  transition:background .35s,color .35s;
+}
+footer a{color:rgba(255,255,255,.6);text-decoration:none;transition:color .2s}
+footer a:hover{color:#fff}
+.footer-inner{
+  max-width:1140px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px;
+}
+.footer-brand{font-family:'Bricolage Grotesque',sans-serif;color:rgba(255,255,255,.7);font-size:1rem}
+.footer-links{display:flex;gap:24px}
+.footer-links a{font-size:.8rem;letter-spacing:.04em}
+
+/* ── ANIMATIONS ─────────────────────────────────────────────────── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+/* ── RESPONSIVE ─────────────────────────────────────────────────── */
+@media(max-width:900px){
+  #hero{grid-template-columns:1fr;min-height:auto}
+  .hero-right{order:2;padding:52px 32px 52px;min-height:auto;gap:0}
+  .hero-left{order:1;padding:60px 32px 48px}
+  .contact-grid{grid-template-columns:1fr;gap:48px}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+}
+@media(max-width:600px){
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:72px 20px}
+  .contact-form-area{padding:24px}
+}
+</style>
+<style>.aw-list{list-style:none;padding:0;margin:0;counter-reset:aw;font-size:.95rem}
+.aw-list>li{counter-increment:aw;position:relative;padding:12px 0 12px 40px;border-bottom:1px solid rgba(128,128,128,.18);color:var(--muted);line-height:1.65}
+.aw-list>li::before{content:counter(aw);position:absolute;left:0;top:12px;width:26px;height:26px;border-radius:50%;border:1.5px solid var(--gold);color:var(--gold);font-size:.78rem;font-weight:700;display:flex;align-items:center;justify-content:center}
+.aw-list strong{color:var(--text)}#awards{background:var(--bg);transition:background .35s}
+.aw-list ul{list-style:none;padding:6px 0 0;margin:0}
+.aw-list ul li{position:relative;padding-left:18px;margin:3px 0}
+.aw-list ul li::before{content:"→";position:absolute;left:0;color:var(--gold);font-size:.75rem;top:3px}
+.aw-list a{color:var(--gold);text-decoration:none;border-bottom:1px dotted currentColor}</style></head>
+<body>
+
+<!-- ── NAV ─────────────────────────────────────────────────────── -->
+<nav>
+  <div class="nav-inner">
+    <a class="nav-brand" href="#hero">David Atinga</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#awards">Awards</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li>
+        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
+          <div class="toggle-track"><div class="toggle-knob"></div></div>
+          <span class="toggle-icon" id="themeIcon">🌙</span>
+        </button>
+      </li>
+    </ul>
+    <div style="display:flex;align-items:center;gap:12px">
+      <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode" style="display:none" id="mobileToggle">
+        <div class="toggle-track"><div class="toggle-knob"></div></div>
+        <span class="toggle-icon" id="mobileThemeIcon">🌙</span>
+      </button>
+      <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#research" onclick="closeMenu()">Research</a>
+  <a href="#teaching" onclick="closeMenu()">Teaching</a>
+  <a href="#experience" onclick="closeMenu()">Experience</a>
+  <a href="#skills" onclick="closeMenu()">Skills</a>
+  <a href="#awards" onclick="closeMenu()">Awards</a>
+  <a href="#contact" onclick="closeMenu()">Contact</a>
+</div>
+
+<!-- ── HERO ─────────────────────────────────────────────────────── -->
+<section id="hero">
+  <div class="hero-left">
+    <h1 class="hero-name">David <em>Atinga</em></h1>
+    <div class="rule10"></div>
+    <div class="sub">Agricultural &amp; Development Economics &nbsp;·&nbsp; M&amp;E &nbsp;·&nbsp; Impact Evaluation</div>
+    <p class="desc">I grew up in farming communities in Northern Ghana, trained in Ghana and Japan, and now live in Minnesota, USA. I use economic methods to study how climate, policy and technology affect household welfare and rural livelihoods.</p>
+    <div class="creds" style="margin-bottom:24px">
+      <div class="crow"><span class="ck">Field</span><span class="cv">Economics &nbsp;·&nbsp; Agricultural Economics &nbsp;·&nbsp; Development Studies</span></div>
+      <div class="crow"><span class="ck">Focus</span><span class="cv">Food security &nbsp;·&nbsp; Technology adoption &nbsp;·&nbsp; Climate variability &nbsp;·&nbsp; Rural livelihoods</span></div>
+    </div>
+    <div class="acts">
+      <a class="btn-p" href="./resume.pdf" target="_blank">↓ Download CV</a>
+      <a class="btn-o" href="#research">View Research →</a>
+      <a class="btn-g" href="#contact">Get in Touch</a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <!-- Avatar with decorative gold ring + label, L1 Portrait Centre -->
+    <div class="hero-avatar-wrap">
+      <div class="hero-avatar-ring">
+        <div class="hero-avatar" id="avatarWrap">
+          <img id="avatarImg" src="./photo.jpg" alt="David Atinga"
+            style="width:100%;height:100%;border-radius:50%;object-fit:cover;display:block"
+            onerror="this.src='./photo.png';this.onerror=function(){this.style.display='none';document.getElementById('avatarFallback').style.display='flex';}"/>
+          <span id="avatarFallback"
+            style="display:none;width:100%;height:100%;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-size:3rem;color:#fff">DA</span>
+        </div>
+      </div>
+      <div class="hero-avatar-label">David Atinga</div>
+    </div>
+
+    <!-- 2×2 Stats -->
+    <div class="hero-stats">
+      <div class="stat-card">
+        <div class="stat-num">10+</div>
+        <div class="stat-label">Years Research</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">5</div>
+        <div class="stat-label">Publications</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">500+</div>
+        <div class="stat-label">Villages Surveyed</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-num">4+</div>
+        <div class="stat-label">Working Papers</div>
+      </div>
+    </div>
+
+    <!-- Research Impact box -->
+    <div class="hero-impact">
+      <div class="hero-impact-title">Research Impact</div>
+      <div class="hero-impact-row">
+        <div class="hero-impact-plat">
+          <div class="hero-impact-platname"><span class="hero-impact-dot rg"></span>ResearchGate</div>
+          <div class="hero-impact-metrics">
+            <div class="hero-impact-pm"><span class="hero-impact-pm-num">57</span><span class="hero-impact-pm-lbl">RG Score</span></div>
+            <div class="hero-impact-pm"><span class="hero-impact-pm-num">755</span><span class="hero-impact-pm-lbl">Reads</span></div>
+            <div class="hero-impact-pm"><span class="hero-impact-pm-num">104</span><span class="hero-impact-pm-lbl">Citations</span></div>
+          </div>
+          <a class="hero-impact-link" href="https://www.researchgate.net/profile/David-Atinga" target="_blank" rel="noopener">researchgate.net ↗</a>
+        </div>
+        <div class="hero-impact-plat">
+          <div class="hero-impact-platname"><span class="hero-impact-dot gs"></span>Google Scholar</div>
+          <div class="hero-impact-metrics">
+            <div class="hero-impact-pm"><span class="hero-impact-pm-num">136</span><span class="hero-impact-pm-lbl">Citations</span></div>
+            <div class="hero-impact-pm"><span class="hero-impact-pm-num">4</span><span class="hero-impact-pm-lbl">H-Index</span></div>
+            <div class="hero-impact-pm"><span class="hero-impact-pm-num">4</span><span class="hero-impact-pm-lbl">I10-Index</span></div>
+          </div>
+          <a class="hero-impact-link" href="https://scholar.google.com/citations?user=jdGp7Q4AAAAJ&hl=en" target="_blank" rel="noopener">scholar.google.com ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Social icons -->
+    <div class="hero-links">
+      <a href="mailto:atingad@gmail.com" title="Email" aria-label="Email">
+        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+      </a>
+      <a href="https://orcid.org/0000-0002-3281-3175" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID">iD</a>
+      <a href="https://www.researchgate.net/profile/David-Atinga" target="_blank" rel="noopener" title="ResearchGate" aria-label="ResearchGate">RG</a>
+      <a href="https://www.linkedin.com/in/atingadavid" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      </a>
+      <a href="https://github.com/AtingaDavid" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+        <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.835 2.807 1.305 3.492.998.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+      </a>
+      <a href="https://scholar.google.com/citations?user=jdGp7Q4AAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">GS</a>
+    </div>
+  </div>
+
+
+</section>
+
+
+<!-- ── ABOUT ────────────────────────────────────────────────────── -->
+<section id="about">
+  <div class="narrow">
+    <div class="section-label">About</div>
+    <h2 class="section-title">Applied economist and development researcher</h2>
+    <div class="section-divider"></div>
+    <div class="lead">
+      <p>I finished my <strong>PhD in Economics at the University of Tokyo</strong> in 2024 on a MEXT (Japanese Government) scholarship. My research asks what happens to farm families in Sub-Saharan Africa when the weather turns against them. Do they keep using the improved farming technologies they adopted? How much do they still invest in their farms? And what does that mean for their harvests and the food on their table? To answer these questions I link household panel surveys to satellite climate data.</p>
+      <p>Much of that survey data I collected myself. For more than ten years I have designed and run household surveys in northern Ghana, including a 108-village panel with a field team of more than 30 people. Along the way I have worked on programs and evaluations for JICA, USAID, FAO, IFPRI, IITA/CGIAR and a World Bank-supported project at COCOBOD.</p>
+      <p>I also write research proposals for donors, including JICA, USAID, IFPRI, JIRCAS and a UNICEF survey consultancy. I have consulted ministry staff, regional directors of agriculture, businesses and donors, and presented findings to Ghana's Ministry of Food and Agriculture.</p>
+    </div>
+    <div class="sub-h">Research interests</div>
+    <div class="pills">
+      <span class="pill">Agricultural transformation</span>
+      <span class="pill">Climate shocks &amp; resilience</span>
+      <span class="pill">Technology adoption &amp; disadoption</span>
+      <span class="pill">Agricultural productivity</span>
+      <span class="pill">Food security &amp; nutrition</span>
+      <span class="pill">Poverty &amp; rural livelihoods</span>
+      <span class="pill">Impact evaluation</span>
+    </div>
+
+    <div class="sub-h">Education</div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">PhD in Economics, University of Tokyo, Japan</div><div class="e-date">2024</div></div>
+      <div class="e-meta">Dissertation: <em>Weather Shocks, Technology Adoption, and Agricultural Transformation in Sub-Saharan Africa</em>. Advisor: Prof. Takeshi Sakurai.</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more">Graduate School of Agricultural and Life Sciences. Admitted through the Department of Global Agricultural Sciences (International Program in Agricultural Development Studies); research and supervision in the Department of Agricultural and Resource Economics. Fields: applied microeconomics and econometrics, project evaluation and policy analysis. MEXT Scholarship. Degree conferred March 2024.</div>
+      </details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">MPhil in Agricultural Economics, University for Development Studies, Ghana</div><div class="e-date">2019</div></div>
+      <div class="e-meta">Thesis: <em>Agricultural Technology Adoption and Market Participation among Smallholder Rice Farmers in Northern Ghana</em>. ATT-IFDC Exceptional Scholarship.</div>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">BA in Integrated Development Studies, University for Development Studies, Ghana</div><div class="e-date">2013</div></div>
+      <div class="e-meta">Major: Economics and Entrepreneurship Development.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── RESEARCH ─────────────────────────────────────────────────── -->
+<section id="research">
+  <div class="narrow">
+    <div class="section-label">Research</div>
+    <h2 class="section-title">Publications and working papers</h2>
+    <div class="section-divider"></div>
+
+    <div class="sub-h" style="margin-top:0">Job market paper</div>
+    <div class="entry paper">
+      <div class="e-title">Weather Matters: Going Beyond Productivity Decline, from Technology Adoption to Disadoption</div>
+      <div class="e-meta">with Takeshi Sakurai</div>
+      <div class="e-actions">
+        <details>
+          <summary>Summary</summary>
+          <div class="more">When bad weather hits, do farmers only lose part of a harvest, or do they also give up the technologies they had adopted? This paper follows smallholder rice farmers in northern Ghana. It looks at how weather shocks lead to technology disadoption, lower spending on inputs and falling productivity, using household panel data linked to satellite weather data. I presented earlier versions at the 11th ASAE International Conference (2022) and the 7th African Conference of Agricultural Economists (2023).</div>
+        </details>
+      </div>
+    </div>
+
+    <div class="sub-h">Peer-reviewed publications</div>
+    <div class="entry paper">
+      <div class="e-title">Analyzing the effect of severe weather on farmers' fertilizer usage and input investment amidst decreasing productivity in single-season agroecosystems</div>
+      <div class="e-meta"><span class="me">Atinga, D.</span>, Awuni, J. A. &amp; Sakurai, T. (2024). <em>Frontiers in Environmental Economics</em>, 3, 1360513.</div>
+      <div class="e-actions">
+        <a class="e-link" href="https://doi.org/10.3389/frevc.2024.1360513" target="_blank" rel="noopener">↗ DOI</a>
+        <details>
+          <summary>Abstract</summary>
+          <div class="more">How fluctuating weather in a single-season agroecological zone affects rice yields, inorganic fertilizer use and other input investment among rain-fed farm households in northern Ghana. Uses 481 rice-farming households in 60 villages, SPEI weather shocks from NASA FLDAS and MERRA-2, and ANCOVA with district fixed effects and multiple-testing adjustments. The results bear on climate-smart agriculture policy in West Africa.</div>
+        </details>
+      </div>
+    </div>
+    <div class="entry paper">
+      <div class="e-title">Climate change, soil water conservation, and productivity: Evidence from cocoa farmers in Ghana</div>
+      <div class="e-meta">Amfo, B., Ali, E. B. &amp; <span class="me">Atinga, D.</span> (2021). <em>Agricultural Systems</em>, 191, 103172.</div>
+      <div class="e-actions">
+        <a class="e-link" href="https://doi.org/10.1016/j.agsy.2021.103172" target="_blank" rel="noopener">↗ DOI</a>
+        <details>
+          <summary>Abstract</summary>
+          <div class="more">Assesses the links between soil water conservation, climate change mitigation and cocoa productivity, using primary data from 400 cocoa farmers in Ghana with three-stage least squares and a two-step Tobit with endogenous regressors. Finds a positive, mutually reinforcing relationship between soil water conservation and cocoa productivity under climate stress.</div>
+        </details>
+      </div>
+    </div>
+    <div class="entry paper">
+      <div class="e-title">Household energy choice for cooking among the time and consumption poor in Ghana</div>
+      <div class="e-meta">Martey, E., Etwire, P. M., <span class="me">Atinga, D.</span> &amp; Yevu, M. (2021). <em>Energy</em>, 226, 120408.</div>
+      <div class="e-actions">
+        <a class="e-link" href="https://doi.org/10.1016/j.energy.2021.120408" target="_blank" rel="noopener">↗ DOI</a>
+        <details>
+          <summary>Abstract</summary>
+          <div class="more">Examines how time poverty and consumption poverty together shape cooking fuel choice in Ghana (GLSS 7, bivariate probit), in the context of SDG 7. Time poverty reduces the use of solid biomass fuel and consumption poverty increases it, pointing to labour-saving technologies to support energy transitions among poor households.</div>
+        </details>
+      </div>
+    </div>
+    <div class="entry paper">
+      <div class="e-title">To attend or not to attend: Examining the relationship between food hardship, school attendance and education expenditure</div>
+      <div class="e-meta">Martey, E., Etwire, P. M. &amp; <span class="me">Atinga, D.</span> (2021). <em>International Journal of Educational Development</em>, 80, 102304.</div>
+      <div class="e-actions">
+        <a class="e-link" href="https://doi.org/10.1016/j.ijedudev.2020.102304" target="_blank" rel="noopener">↗ DOI</a>
+        <details>
+          <summary>Abstract</summary>
+          <div class="more">Uses 14,009 households from the Ghana Living Standards Survey (round 7) and an instrumental variables approach. Food hardship lowers children's school attendance and household spending on education, with differences by welfare group and child gender.</div>
+        </details>
+      </div>
+    </div>
+    <div class="entry paper">
+      <div class="e-title">Factors influencing access to credits among micro and small agro-based enterprises in the Tamale Metropolis, Ghana</div>
+      <div class="e-meta">Sulemana, S., Ayambila, S. &amp; <span class="me">Atinga, D.</span> (2017). <em>Journal of Economics, Management and Trade</em>, 20(3), 1–15.</div>
+      <div class="e-actions">
+        <a class="e-link" href="https://doi.org/10.9734/JEMT/2017/39154" target="_blank" rel="noopener">↗ DOI</a>
+        <details>
+          <summary>Abstract</summary>
+          <div class="more">Uses primary survey data to identify what determines credit access among micro and small agro-based enterprises in the Tamale Metropolis, and the barriers smallholder agribusiness operators face.</div>
+        </details>
+      </div>
+    </div>
+
+    <div class="sub-h">Working papers</div>
+    <div class="entry"><div class="e-title">Weather shocks and household food security: Disaggregated impacts on food share, dietary diversity and consumption by source</div></div>
+    <div class="entry"><div class="e-title">Climate change and employment dynamics: Sectoral transitions in East and West Africa</div></div>
+    <div class="entry"><div class="e-title">Farmer knowledge, climate perceptions and regenerative agricultural practices in Ghana</div></div>
+    <div class="entry"><div class="e-title">Sustainable agricultural practices and carbon dioxide concentration in Ghana</div></div>
+
+    <details class="block">
+      <summary>Research in progress and presentations</summary>
+      <div class="more">
+        <ul>
+          <li><strong>Rice Green Revolution in Sub-Saharan Africa's rainfed agroecologies:</strong> long-term impact and spatial spillover effects on production knowledge and capabilities.</li>
+          <li><strong>Weather shocks, market access and the structural change of agriculture in Ethiopia, Nigeria and Uganda:</strong> LSMS-ISA panels (90,000+ household observations) linked to CHIRPS, ERA5-Land, TerraClimate, MODIS NDVI, VIIRS night-time lights, WFP food prices and ACLED conflict data.</li>
+          <li><strong>Presentations:</strong> All African Symposium on Climate Change Adaptation, ICCIRP (2023); 7th African Conference of Agricultural Economists, AAAE (2023); 11th Asian Society of Agricultural Economists International Conference (2022).</li>
+        </ul>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ── TEACHING ─────────────────────────────────────────────────── -->
+<section id="teaching">
+  <div class="narrow">
+    <div class="section-label">Teaching</div>
+    <h2 class="section-title">Teaching and mentoring</h2>
+    <div class="section-divider"></div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Graduate Tutor, University of Tokyo</div><div class="e-date">2021 – 2024</div></div>
+      <div class="e-meta">One-on-one tutoring of MSc and PhD students from more than six countries in microeconomic theory, development economics and empirical methods.</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more">Department of Agricultural and Resource Economics. Guided students through entrance exam preparation, research design, proposal writing, fieldwork, data management, analysis and thesis completion. Contributed to several successful thesis defences; the department recognised this work.</div>
+      </details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Teaching Assistant, University for Development Studies, Ghana</div><div class="e-date">2018 – 2020</div></div>
+      <div class="e-meta">International Agricultural Commodity Trade (graduate); Agricultural Marketing and International Trade (undergraduate).</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more">Ran tutorials and discussion groups, graded assignments, supported lectures, and prepared case-based materials linking trade theory to agricultural markets in Sub-Saharan Africa.</div>
+      </details>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">English Language Instructor, Tokyo Global Gateway, Japan</div><div class="e-date">2022 – 2023</div></div>
+      <div class="e-meta">Communicative, role-play-based English for elementary through senior high school students.</div>
+    </div>
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Trainer of Enumerators and Research Teams, Ghana</div><div class="e-date">2013 – Present</div></div>
+      <div class="e-meta">Designed and delivered training on more than 15 projects: CAPI with Survey Solutions, SurveyCTO and Mlax; data quality; interviews and focus groups; M&amp;E; research ethics and participant protection.</div>
+    </div>
+    <details class="block">
+      <summary>Teaching philosophy</summary>
+      <div class="more">I teach economics through real examples, discussion and working through problems together. To explain theory I use African data, policy cases and stories from my own fieldwork. I teach applied econometrics one step at a time, starting with the intuition and building up to formal identification, so students gain confidence as they gain skill. I would be glad to supervise theses and bring students into data-driven research, especially first-generation students and students from underrepresented backgrounds.</div>
+    </details>
+  </div>
+</section>
+
+<!-- ── EXPERIENCE ───────────────────────────────────────────────── -->
+<section id="experience">
+  <div class="narrow">
+    <div class="section-label">Experience</div>
+    <h2 class="section-title">Research, evaluation and field experience</h2>
+    <div class="section-divider"></div>
+
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Data Quality Officer (Consultant), Sambus Geospatial Limited</div><div class="e-date">2025 – Present</div></div>
+      <div class="e-meta">M&amp;E information system for the Ghana–World Bank Tree Crops Diversification Project at COCOBOD (remote).</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more"><ul>
+          <li>Advise on the data quality framework, system features, architecture and monitoring design to meet World Bank requirements.</li>
+          <li>Supervise daily field activities against plan and quality standards; train field teams on data quality.</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Independent Survey Research and Data Infrastructure Consultant</div><div class="e-date">2024 – Present</div></div>
+      <div class="e-meta">Survey Solutions design and hosting, paradata quality control and climate data linkage. <a href="https://atingasurvey.netlify.app/" target="_blank" rel="noopener">atingasurvey.netlify.app ↗</a></div>
+      <details>
+        <summary>Details</summary>
+        <div class="more"><ul>
+          <li>Set up and host World Bank Survey Solutions servers and design CAPI, CAWI and CATI questionnaires (deployments of up to 5,000 interviews).</li>
+          <li>Built an R, PostgreSQL and Metabase pipeline that reads the Survey Solutions API and uses paradata to score interviewer risk and flag possible fraud (<a href="https://atingasurvey.netlify.app/paradata-report" target="_blank" rel="noopener">public demo on simulated data</a>).</li>
+          <li>Process CHIRPS and ERA5-Land data in Google Earth Engine, compute extreme-climate indices, and merge them with household survey data.</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="entry">
+      <div class="e-row"><div class="e-title">PhD Researcher, University of Tokyo</div><div class="e-date">2021 – 2024</div></div>
+      <div class="e-meta">Led the follow-up round of a 108-village rice Green Revolution panel survey in northern Ghana with 30+ field staff.</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more"><ul>
+          <li>Designed the questionnaires and experiment, and deployed and managed the survey in World Bank Survey Solutions.</li>
+          <li>On-the-ground research coordinator for the JICA research team's randomized controlled trial fieldwork in 2022 and 2023.</li>
+          <li>Estimated effects of weather shocks on disadoption, input investment, yields and commercialization with panel fixed effects, difference-in-differences and IV, using satellite weather data and nearest-neighbor spillover measures.</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Research Assistant and Field Research Coordinator, UDS / JICA / University of Tokyo</div><div class="e-date">2017 – 2021</div></div>
+      <div class="e-meta">Main field coordinator for JICA-funded rice research, including a randomized controlled trial of rice market, processing and post-harvest interventions; supervised 30 field staff across 108 villages.</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more"><ul>
+          <li>Rice farmer census (2018), baseline survey (2018) and endline survey (2020–2021): planning, enumerator training, quality control and reporting.</li>
+          <li>Supervised collection of seed samples from 1,200 rice farmers for paddy quality analysis.</li>
+          <li>Ran preliminary econometric analysis, drafted reports and helped prepare rice policy recommendations.</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Research and evaluation consultancies, Ghana</div><div class="e-date">2016 – 2021</div></div>
+      <div class="e-meta">Making Cents International (USAID), IITA, University of Manchester (FutureDAMS), Ghana Statistical Service, Mendez England &amp; Associates (USAID), FAO/MoFA, AGRA/USAID, UKAID/DFID (MADE), Bioversity International.</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more"><ul>
+          <li><strong>Youth Researcher</strong>, Making Cents International (2021): Ghana Rapid Youth Assessment for the USAID/Ghana 2020–2025 Country Development Cooperation Strategy.</li>
+          <li><strong>Consultant</strong>, IITA (2020): field implementation of choice experiment surveys in northern Ghana.</li>
+          <li><strong>District Data Monitor</strong>, Ghana Statistical Service, 2020 Population and Housing Census.</li>
+          <li><strong>Research Supervisor</strong>, FutureDAMS, University of Manchester (2019–2020): Ghana Irrigation Typologies household survey.</li>
+          <li><strong>Technical Assistant</strong>, Mendez England &amp; Associates (2017): performance evaluation of the USAID Feed the Future Innovation Lab for Small-Scale Irrigation.</li>
+          <li><strong>Research Assistant</strong>, FAO/MoFA (2017): evaluation of the Medium Term Agricultural Sector Investment Plan (METASIP); presented findings to MoFA.</li>
+          <li><strong>Research Assistant</strong>, AGRA/USAID (2017): performance review of the Northern Sector Agriculture Investment Coordination Unit.</li>
+          <li><strong>Consulting Team Member</strong>, MADE, UKAID/DFID (2016): technology adoption and market systems assessment under the M4P framework.</li>
+          <li><strong>Research Assistant</strong>, Bioversity International under IITA (2016): Africa RISING field surveys and focus groups.</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="entry">
+      <div class="e-row"><div class="e-title">Survey research and M&amp;E, Ghana</div><div class="e-date">2012 – 2016</div></div>
+      <div class="e-meta">Center for Insight Monitoring and Evaluation, Innovations for Poverty Action, CSIR-SARI, USAID Africa RISING and Penn State.</div>
+      <details>
+        <summary>Details</summary>
+        <div class="more"><ul>
+          <li><strong>Research, M&amp;E Services Manager</strong>, Center for Insight Monitoring and Evaluation (2014–2016): evaluation frameworks, theories of change, logframes, baseline surveys and impact studies.</li>
+          <li><strong>Survey Research Supervisor</strong>, Innovations for Poverty Action, Accra (2015–2016), including the Quality Preschool for Ghana study with New York University.</li>
+          <li><strong>Research Assistant</strong>, Penn State and CSIR-SARI seed systems project (2013).</li>
+          <li><strong>Research Assistant</strong>, USAID Africa RISING (Rice) CAPI baseline surveys (2012–2014).</li>
+          <li><strong>National Service Research Assistant</strong>, CSIR-SARI Socioeconomics Division (2012–2013), including fieldwork in conflict-affected Bawku and Yendi.</li>
+        </ul></div>
+      </details>
+    </div>
+
+    <div class="sub-h">Partners and clients</div>
+    <div class="pills">
+      <span class="pill">JICA</span>
+      <span class="pill">USAID</span>
+      <span class="pill">IITA / CGIAR</span>
+      <span class="pill">UKAID / DFID</span>
+      <span class="pill">WFP</span>
+      <span class="pill">JIRCAS</span>
+      <span class="pill">Making Cents International</span>
+      <span class="pill">MoFA Ghana</span>
+      <span class="pill">Ghana Statistical Service</span>
+      <span class="pill">University of Manchester</span>
+    </div>
+    <details style="margin-top:10px">
+      <summary>More</summary>
+      <div class="pills" style="margin-top:10px">
+        <span class="pill">World Bank-supported project (COCOBOD)</span>
+        <span class="pill">FAO</span>
+        <span class="pill">IFPRI</span>
+        <span class="pill">AGRA</span>
+        <span class="pill">Innovations for Poverty Action</span>
+        <span class="pill">Bioversity International</span>
+        <span class="pill">Africa Rice Center</span>
+        <span class="pill">Penn State</span>
+        <span class="pill">New York University</span>
+        <span class="pill">CSIR-SARI</span>
+      </div>
+    </details>
+  </div>
+</section>
+
+<!-- ── SKILLS ───────────────────────────────────────────────────── -->
+<section id="skills">
+  <div class="narrow">
+    <div class="section-label">Skills</div>
+    <h2 class="section-title">Methods and tools</h2>
+    <div class="section-divider"></div>
+    <dl class="skill-list">
+      <dt>Methods</dt>
+      <dd>Panel fixed and random effects, difference-in-differences, IV/2SLS, ANCOVA, propensity score matching, regression discontinuity, choice experiments, spillover measurement; RCT field coordination.</dd>
+      <dt>Surveys</dt>
+      <dd>Questionnaire and sample design; CAPI, CAWI and CATI in Survey Solutions, ODK and CSPro (SurveyCTO training); surveys of up to 3,000 interviews across 190+ communities; teams of 30+ field staff; paradata quality control.</dd>
+      <dt>M&amp;E</dt>
+      <dd>Baseline, midline and endline surveys; theories of change, logframes, results matrices and indicators; M&amp;E frameworks and information systems meeting World Bank, USAID and IFAD requirements; data quality frameworks.</dd>
+      <dt>Data</dt>
+      <dd>LSMS-ISA, GLSS, DHS; CHIRPS, ERA5-Land, TerraClimate, MODIS NDVI, VIIRS night-time lights; FIES and RIMA measurement.</dd>
+      <dt>Software</dt>
+      <dd>Stata (advanced), R, SPSS, LaTeX, Google Earth Engine, PostgreSQL, Metabase, GitHub Actions; Python (basic).</dd>
+      <dt>Languages</dt>
+      <dd>English (fluent), Gurune/Frafra (native), Dagbani and Twi (very good), French and Japanese (basic).</dd>
+    </dl>
+  </div>
+</section>
+
+<!-- ── AWARDS ───────────────────────────────────────────────────── -->
+<section id="awards">
+  <div class="narrow">
+    <div class="section-label">Recognition</div>
+    <h2 class="section-title">Awards, training and service</h2>
+    <div class="section-divider"></div>
+    <ol class="aw-list">
+      <li><strong>MEXT Scholarship</strong>, Government of Japan, for doctoral study at the University of Tokyo.</li>
+      <li><strong>ATT-IFDC Exceptional Scholarship</strong>, International Fertilizer Development Center, for MPhil research.</li>
+      <li><strong>FAO eLearning Academy badges</strong> (passed graded quizzes; verify at <a href="https://elearning.fao.org" target="_blank" rel="noopener">elearning.fao.org</a>):
+        <ul>
+          <li><a href="https://elearning.fao.org/badges/badge.php?hash=1d4311f88167b926ea55467c541273860091d40d" target="_blank" rel="noopener">SDG Indicator 2.1.2, Using the Food Insecurity Experience Scale (FIES)</a></li>
+          <li><a href="https://elearning.fao.org/badges/badge.php?hash=424d58cce6f67ecc757f78f0d3b582701f7b4d97" target="_blank" rel="noopener">Understanding RIMA, the Resilience Index Measurement and Analysis</a></li>
+          <li><a href="https://elearning.fao.org/badges/badge.php?hash=e559be992f2f205931adc44a6353fc1791a80b67" target="_blank" rel="noopener">Theory-Based Impact Evaluation for Rural Poverty Reduction</a></li>
+        </ul>
+      </li>
+      <li><strong>FAO eLearning Academy course</strong> (no badge): M&amp;E Plan for Food Security and Agriculture Programs.</li>
+      <li><strong>Other training</strong>:
+        <ul>
+          <li>Ghana Statistical Service: trainer of trainers for census data monitors (CSPro and Stata), 2020</li>
+          <li>IFPRI: CAPI data collection and field research</li>
+          <li>Innovations for Poverty Action: SurveyCTO and research ethics</li>
+          <li>AfricaLead: scaling up food and nutrition security</li>
+          <li>Project Management Research Institute of Ghana: project management</li>
+        </ul>
+      </li>
+      <li><strong>Referee</strong> for <em>Journal of Agriculture and Food Research</em> and <em>Sustainable Futures</em>. Member, African Association of Agricultural Economists and Ghana Association of Agricultural Economists.</li>
+    </ol>
+  </div>
+</section>
+
+<!-- ── CONTACT ─────────────────────────────────────────────────────── -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label">Contact</div>
+    <h2 class="section-title">Get in<br/><em style="font-family:'Bricolage Grotesque',sans-serif;font-style:italic">touch</em></h2>
+    <div class="section-divider"></div>
+    <div class="contact-grid">
+      <div class="contact-text reveal">
+        <p>
+          I am looking for <strong>research and academic positions</strong> and <strong>development consultancy roles</strong> in agricultural economics, development economics, food security, impact evaluation and M&amp;E.
+        </p>
+        <p>
+          If you work on related research, are evaluating a program, or have an opening that fits my background, I would be glad to hear from you.
+        </p>
+        <p>
+          <strong>US permanent resident</strong>, authorized to work in the United States without sponsorship. Willing to relocate and to travel frequently to Africa and Asia.
+        </p>
+
+        <div class="open-to-block">
+          <div class="open-to-title">Open To</div>
+          <div class="open-to-list">
+            <span class="open-to-pill">Research &amp; Academic Positions</span>
+            <span class="open-to-pill">M&amp;E Consultancy</span>
+            <span class="open-to-pill">Impact Evaluation</span>
+            <span class="open-to-pill">Development Consulting</span>
+            <span class="open-to-pill">Remote Research Roles</span>
+            <span class="open-to-pill">International Assignments</span>
+          </div>
+        </div>
+
+        <div class="contact-items" style="margin-top:24px">
+          <a class="contact-item" href="mailto:atingad@gmail.com">
+            <div class="contact-item-icon">✉</div>
+            <div>
+              <div class="contact-item-label">Primary Email</div>
+              <div class="contact-item-val">atingad@gmail.com</div>
+            </div>
+          </a>
+          <a class="contact-item" href="mailto:atingadavid@yahoo.com">
+            <div class="contact-item-icon">✉</div>
+            <div>
+              <div class="contact-item-label">Secondary Email</div>
+              <div class="contact-item-val">atingadavid@yahoo.com</div>
+            </div>
+          </a>
+          <a class="contact-item" href="https://www.linkedin.com/in/atingadavid" target="_blank" rel="noopener">
+            <div class="contact-item-icon">in</div>
+            <div>
+              <div class="contact-item-label">LinkedIn</div>
+              <div class="contact-item-val">linkedin.com/in/atingadavid</div>
+            </div>
+          </a>
+
+          <div class="contact-item" style="cursor:default">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <div class="contact-item-label">Location</div>
+              <div class="contact-item-val">Coon Rapids, MN 55433, USA</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="contact-form-area reveal">
+        <div class="form-title">Send a message</div>
+        <form id="contactForm" action="https://formspree.io/f/mbdwkyry" method="POST">
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off"/>
+          <div class="form-group">
+            <label for="fname">Your Name</label>
+            <input type="text" id="fname" name="name" placeholder="Dr. Jane Smith" required/>
+          </div>
+          <div class="form-group">
+            <label for="femail">Email Address</label>
+            <input type="email" id="femail" name="email" placeholder="jane@institution.edu" required/>
+          </div>
+          <div class="form-group">
+            <label for="forg">Organisation / Institution</label>
+            <input type="text" id="forg" name="organisation" placeholder="University / IFAD / World Bank…"/>
+          </div>
+          <div class="form-group">
+            <label for="ftype">Enquiry Type</label>
+            <select id="ftype" name="enquiry_type">
+              <option value="">Select…</option>
+              <option>Academic Position / Fellowship</option>
+              <option>Research Collaboration</option>
+              <option>M&amp;E Consultancy</option>
+              <option>Impact Evaluation</option>
+              <option>Development Consulting</option>
+              <option>Teaching &amp; Mentorship</option>
+              <option>Media / Interview</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="fsubject">Subject</label>
+            <input type="text" id="fsubject" name="subject" placeholder="Research collaboration / Job opportunity…" required/>
+          </div>
+          <div class="form-group">
+            <label for="fmessage">Message</label>
+            <textarea id="fmessage" name="message" placeholder="Tell me about your research or opportunity…" required></textarea>
+          </div>
+          <button class="form-btn" type="submit" id="submitBtn">Send Message →</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ─────────────────────────────────────────────────────── -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">David Atinga</span>
+    <span style="font-size:.8rem">Coon Rapids, MN, USA</span>
+    <div class="footer-links">
+      <a href="mailto:atingad@gmail.com">Email</a>
+      <a href="https://www.linkedin.com/in/atingadavid" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/AtingaDavid" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://orcid.org/0000-0002-3281-3175" target="_blank" rel="noopener">ORCID</a>
+      <a href="https://davidatinga.netlify.app/" target="_blank" rel="noopener">Website</a>
+    </div>
+  </div>
+  <div style="margin-top:16px;font-size:.75rem">© 2026 David Atinga</div>
+</footer>
+
+<script>
+// ── THEME TOGGLE ─────────────────────────────────────────────────
+function applyTheme(theme) {
+  document.documentElement.setAttribute('data-theme', theme);
+  const isDark = theme === 'dark';
+  document.querySelectorAll('#themeIcon,#mobileThemeIcon').forEach(el => {
+    el.textContent = isDark ? '☀️' : '🌙';
+  });
+}
+function toggleTheme() {
+  const current = document.documentElement.getAttribute('data-theme') || 'light';
+  applyTheme(current === 'light' ? 'dark' : 'light');
+}
+(function() {
+  // Always open in dark mode; the toggle switches only for the current visit
+  applyTheme('dark');
+})();
+function checkMobileToggle() {
+  const mt = document.getElementById('mobileToggle');
+  if (mt) mt.style.display = window.innerWidth <= 900 ? 'flex' : 'none';
+}
+checkMobileToggle();
+window.addEventListener('resize', checkMobileToggle);
+
+// ── MOBILE MENU ───────────────────────────────────────────────────
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+
+// ── SCROLL REVEAL ─────────────────────────────────────────────────
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal').forEach((el, i) => {
+  if (el.classList.contains('reveal')) el.style.transitionDelay = (i % 4) * 0.07 + 's';
+  observer.observe(el);
+});
+
+// ── NAV ACTIVE HIGHLIGHT ──────────────────────────────────────────
+const sections = document.querySelectorAll('section[id]');
+const navLinks = document.querySelectorAll('.nav-links a');
+window.addEventListener('scroll', () => {
+  let cur = '';
+  sections.forEach(s => {
+    if (window.scrollY >= s.offsetTop - 100) cur = s.id;
+  });
+  navLinks.forEach(a => {
+    a.style.color = a.getAttribute('href') === '#' + cur ? 'var(--forest)' : '';
+  });
+}, { passive: true });
+
+// ── CONTACT FORM ──────────────────────────────────────────────────
+document.getElementById('contactForm').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+  const status = document.getElementById('formStatus');
+  status.className = 'form-status';
+  status.textContent = '';
+  const action = this.getAttribute('action');
+  if (action.includes('YOUR_FORMSPREE_ID')) {
+    status.className = 'form-status error';
+    status.textContent = '⚠ Please replace YOUR_FORMSPREE_ID with your Formspree form ID.';
+    return;
+  }
+  btn.textContent = 'Sending…';
+  btn.disabled = true;
+  try {
+    const data = new FormData(this);
+    const response = await fetch(action, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    });
+    if (response.ok) {
+      status.className = 'form-status success';
+      status.textContent = '✓ Message sent successfully. I will be in touch soon, thank you!';
+      this.reset();
+    } else {
+      const json = await response.json().catch(() => ({}));
+      throw new Error(json.error || 'Submission failed');
+    }
+  } catch (err) {
+    status.className = 'form-status error';
+    status.textContent = '✗ There was a problem sending your message. Please email directly at atingad@gmail.com';
+  } finally {
+    btn.textContent = 'Send Message →';
+    btn.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
