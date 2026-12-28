@@ -217,8 +217,8 @@ nav{
   box-shadow:var(--shadow);--gold:#E9B65C;transition:border-color .35s}
 .hp>div{width:100%}
 .hp-id{display:flex;flex-direction:column;align-items:center}
-.hp .hx-photo{width:104px;height:104px}
-.hp .hx-photo span{font-size:2rem}
+.hp .hx-photo{width:156px;height:156px}
+.hp .hx-photo span{font-size:3rem}
 .hp-name{font-family:'JetBrains Mono',monospace;font-size:.9rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);line-height:1.4;margin-top:7px}
 .hp-stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}
 .hp-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:7px;padding:9px 8px;text-align:center}
@@ -315,10 +315,10 @@ details.block{margin-top:22px;padding:14px 18px;border:1px solid var(--card-bdr)
 .ab-r:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--gold)}
 .ab-r p{padding-top:3px}
 /* one bullet per degree, teaching role and job */
-#about .entry,#teaching .entry,#experience .entry{position:relative;padding:18px 0 18px 26px}
-#about .entry::before,#teaching .entry::before,#experience .entry::before{content:"";position:absolute;left:3px;top:calc(18px + .75rem - 4.5px);width:9px;height:9px;border-radius:50%;background:var(--gold)}
-#about .e-title,#teaching .e-title,#experience .e-title{font-size:1rem;font-weight:600}
-#about .e-meta,#teaching .e-meta,#experience .e-meta{font-size:.92rem;margin-top:4px;text-wrap:pretty}
+#about .entry,#teaching .entry,#experience .entry,#research .pub{position:relative;padding:18px 0 18px 26px}
+#about .entry::before,#teaching .entry::before,#experience .entry::before,#research .pub::before{content:"";position:absolute;left:3px;top:calc(18px + .75rem - 4.5px);width:9px;height:9px;border-radius:50%;background:var(--gold)}
+#about .e-title,#teaching .e-title,#experience .e-title,#research .pub .e-title{font-size:1rem;font-weight:600}
+#about .e-meta,#teaching .e-meta,#experience .e-meta,#research .pub .e-meta{font-size:.92rem;margin-top:4px;text-wrap:pretty}
 @media(max-width:600px){
   section{padding:60px 20px}
   .e-row{flex-direction:column;gap:2px}
@@ -617,7 +617,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
     </div>
 
     <div class="sub-h">Peer-reviewed publications</div>
-    <div class="entry paper">
+    <div class="entry paper pub">
       <div class="e-title">Analyzing the effect of severe weather on farmers' fertilizer usage and input investment amidst decreasing productivity in single-season agroecosystems</div>
       <div class="e-meta"><span class="me">Atinga, D.</span>, Awuni, J. A. &amp; Sakurai, T. (2024). <em>Frontiers in Environmental Economics</em>, 3, 1360513.</div>
       <div class="e-actions">
@@ -628,7 +628,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
         </details>
       </div>
     </div>
-    <div class="entry paper">
+    <div class="entry paper pub">
       <div class="e-title">Climate change, soil water conservation, and productivity: Evidence from cocoa farmers in Ghana</div>
       <div class="e-meta">Amfo, B., Ali, E. B. &amp; <span class="me">Atinga, D.</span> (2021). <em>Agricultural Systems</em>, 191, 103172.</div>
       <div class="e-actions">
@@ -639,7 +639,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
         </details>
       </div>
     </div>
-    <div class="entry paper">
+    <div class="entry paper pub">
       <div class="e-title">Household energy choice for cooking among the time and consumption poor in Ghana</div>
       <div class="e-meta">Martey, E., Etwire, P. M., <span class="me">Atinga, D.</span> &amp; Yevu, M. (2021). <em>Energy</em>, 226, 120408.</div>
       <div class="e-actions">
@@ -650,7 +650,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
         </details>
       </div>
     </div>
-    <div class="entry paper">
+    <div class="entry paper pub">
       <div class="e-title">To attend or not to attend: Examining the relationship between food hardship, school attendance and education expenditure</div>
       <div class="e-meta">Martey, E., Etwire, P. M. &amp; <span class="me">Atinga, D.</span> (2021). <em>International Journal of Educational Development</em>, 80, 102304.</div>
       <div class="e-actions">
@@ -661,7 +661,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
         </details>
       </div>
     </div>
-    <div class="entry paper">
+    <div class="entry paper pub">
       <div class="e-title">Factors influencing access to credits among micro and small agro-based enterprises in the Tamale Metropolis, Ghana</div>
       <div class="e-meta">Sulemana, S., Ayambila, S. &amp; <span class="me">Atinga, D.</span> (2017). <em>Journal of Economics, Management and Trade</em>, 20(3), 1–15.</div>
       <div class="e-actions">
