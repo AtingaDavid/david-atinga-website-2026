@@ -121,7 +121,7 @@ nav{
   transition:background .35s ease, border-color .35s ease;
 }
 .nav-inner{
-  max-width:1140px;margin:0 auto;padding:0 32px;
+  max-width:1204px;margin:0 auto;padding:0 32px;
   display:flex;align-items:center;justify-content:space-between;
   width:100%;
 }
@@ -175,218 +175,85 @@ nav{
 }
 .mobile-menu.open{display:flex}
 
-/* ── HERO — L1 Portrait Centre ───────────────────────────────────── */
-#hero{
-  min-height:100vh;
-  display:grid;grid-template-columns:45fr 55fr;
-  padding-top:64px;overflow:hidden;position:relative;
+/* ── PAGE 1 (HERO) ──────────────────────────────────────────────── */
+#hero{min-height:100vh;padding:96px 32px 32px;display:flex;align-items:center;background:var(--bg);transition:background .35s}
+.hx{width:100%;max-width:1140px;margin:0 auto}
+#hero{--l:var(--ct-line)}[data-theme="light"] #hero{--l:var(--card-bdr)}
+.hx-main{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px}
+.hx-text{display:flex;flex-direction:column}
+.hx-name{font-family:'Bricolage Grotesque',sans-serif;font-size:clamp(2.6rem,4.2vw,3.5rem);font-weight:700;line-height:1.08;letter-spacing:-.01em;color:var(--forest)}
+.hx-name em{font-style:italic;color:var(--sage)}
+.hx-rule{width:48px;height:3px;background:var(--gold);border-radius:2px;margin:16px 0 16px}
+.hx-sub{font-size:1.08rem;font-weight:500;color:var(--text);line-height:1.5;text-wrap:balance}
+.hx-desc{font-size:1rem;color:var(--muted);line-height:1.7;text-wrap:pretty}
+.hx-k{font-family:'Bricolage Grotesque',sans-serif;font-size:.98rem;font-weight:700;color:var(--forest);line-height:1.4}
+.hx-v{font-size:.9rem;color:var(--muted);line-height:1.6}
+.hx-v span{white-space:nowrap}
+.hx-v span:not(:last-child)::after{content:"·";margin:0 .08em 0 .32em;color:var(--gold);font-weight:700}
+.hx-acts{display:flex;flex-wrap:wrap;gap:12px}
+.hx-acts a{font-size:.9rem;font-weight:600;line-height:1.4;padding:11px 22px;border-radius:5px;border:1.5px solid var(--forest);color:var(--forest);text-decoration:none;transition:background .2s,color .2s}
+.hx-acts a:first-child,.hx-acts a:hover{background:var(--forest);color:var(--btn-ink)}
+.hx-acts a:first-child:hover{background:var(--forest2);border-color:var(--forest2)}
+.hx-acts a:last-child{border-color:var(--gold);color:var(--gold)}
+.hx-acts a:last-child:hover{background:var(--gold);color:var(--btn-ink)}
+.hx a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hx-photo{width:124px;height:124px;border-radius:50%;overflow:hidden;background:var(--sage);border:2px solid var(--gold);padding:4px;background-clip:content-box;flex:none}
+.hx-photo img,.hx-photo span{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block}
+.hx-photo span{display:none;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-size:2.4rem;color:#fff}
+.hx-links{display:flex;justify-content:center;gap:10px}
+.hx-links a{width:36px;height:36px;border-radius:50%;border:1px solid var(--ct-line);display:flex;align-items:center;justify-content:center;color:var(--muted);text-decoration:none;font-size:.76rem;font-weight:600;transition:border-color .2s,color .2s}
+.hx-links a:hover{border-color:var(--gold);color:var(--gold)}
+.hx-links svg{width:15px;height:15px;fill:currentColor}
+.hx-boxes{display:flex;flex-direction:column;gap:14px}
+.hx-box{position:relative;display:flex;align-items:center;gap:16px;background:var(--card-bg);border:1px solid var(--card-bdr);border-radius:8px;padding:13px 20px;transition:background .35s,border-color .35s}
+.hx-link .hx-box+.hx-box::before{content:"";position:absolute;left:36px;top:-15px;width:2px;height:14px;background:var(--gold)}
+.hx-ico{flex:none;width:34px;height:34px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center}
+.hx-ico svg{width:16px;height:16px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.hx-box .hx-desc{font-size:.95rem;line-height:1.6}
+.hx-text{justify-content:space-between;gap:22px}
+/* right side: photo, numbers, Research Impact, links */
+.hp{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:13px;padding:20px 26px;border-radius:8px;border:1px solid var(--card-bdr);
+  background:radial-gradient(ellipse at 50% 80%,rgba(109,191,138,.08) 0%,transparent 60%),radial-gradient(ellipse at 75% 15%,rgba(224,168,74,.06) 0%,transparent 50%),var(--hero-panel);
+  box-shadow:var(--shadow);--gold:#E9B65C;transition:border-color .35s}
+.hp>div{width:100%}
+.hp-id{display:flex;flex-direction:column;align-items:center}
+.hp .hx-photo{width:104px;height:104px}
+.hp .hx-photo span{font-size:2rem}
+.hp-name{font-family:'JetBrains Mono',monospace;font-size:.9rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);line-height:1.4;margin-top:7px}
+.hp-stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:9px}
+.hp-stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:7px;padding:9px 8px;text-align:center}
+.hp-stats b{display:block;font-family:'Bricolage Grotesque',sans-serif;font-size:1.4rem;font-weight:500;color:#fff;line-height:1.1}
+.hp-stats span,.hp-plat h3,.hp-plat p span,.hp-plat a{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.05em;text-transform:uppercase;color:rgba(255,255,255,.76);line-height:1.4}
+.hp-stats span{display:block;margin-top:3px}
+.hp-imp{border-radius:8px;overflow:hidden;background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.12)}
+.hp-imp h2{font-family:'JetBrains Mono',monospace;font-size:.84rem;font-weight:500;letter-spacing:.13em;text-transform:uppercase;text-align:center;color:var(--gold);line-height:1.4;padding:6px 12px;border-bottom:1px solid rgba(255,255,255,.1)}
+.hp-cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.hp-plat{padding:8px 16px 7px}
+.hp-plat+.hp-plat{border-left:1px solid rgba(255,255,255,.1)}
+.hp-plat h3{display:flex;align-items:center;gap:7px;font-weight:500;margin-bottom:3px}
+.hp-plat i{width:7px;height:7px;border-radius:50%;flex:none}
+.hp-plat .rg{background:#00CCBB}.hp-plat .gs{background:#4285F4}
+.hp-plat p{display:flex;align-items:baseline;gap:8px;line-height:1.3}
+.hp-plat p b{font-family:'Bricolage Grotesque',sans-serif;font-size:1.05rem;font-weight:500;color:#fff;line-height:1.3;min-width:34px}
+.hp-plat a{display:block;text-transform:none;letter-spacing:0;font-size:.72rem;text-decoration:none;margin-top:4px;padding-top:4px;border-top:1px solid rgba(255,255,255,.1);transition:color .2s}
+.hp-plat a:hover{color:#fff}
+.hp .hx-links a{width:34px;height:34px;border-color:rgba(255,255,255,.34);color:rgba(255,255,255,.82)}
+.hp .hx-links a:hover{border-color:var(--gold);color:#fff}
+@media(max-width:960px){
+  #hero{min-height:0;padding:100px 32px 56px}
+  .hx-main{grid-template-columns:minmax(0,1fr);gap:36px}
 }
-.hero-left{
-  display:flex;flex-direction:column;justify-content:center;
-  padding:80px 64px 80px 52px;position:relative;z-index:2;
+@media(max-width:600px){
+  #hero{padding:96px 20px 52px}
+  .hx-box{padding:13px 16px}
+  .hp{padding:24px 16px}
+  .hp-plat{padding:8px 11px 7px}
+  .hp-stats span,.hp-plat h3,.hp-plat p span{letter-spacing:0}
+  .hp-plat{padding:8px 9px 7px}
+  .hp-plat a{font-size:.64rem;white-space:nowrap;letter-spacing:-.02em}
+  .hp-plat p{gap:5px}
+  .hx-acts a{flex:1 1 100%;text-align:center}
 }
-.hero-tag{
-  font-family:'JetBrains Mono',monospace;font-size:.72rem;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--gold);
-  margin-bottom:20px;
-  opacity:0;animation:fadeUp .6s .1s cubic-bezier(.4,0,.2,1) forwards;
-}
-.hero-name{
-  font-family:'Bricolage Grotesque',sans-serif;
-  font-size:clamp(2.8rem,4.5vw,4.4rem);
-  line-height:1.05;color:var(--forest);
-  margin-bottom:16px;
-  opacity:0;animation:fadeUp .7s .2s cubic-bezier(.4,0,.2,1) forwards;
-}
-.hero-name em{font-style:italic;color:var(--sage)}
-.hero-title{
-  font-size:1rem;font-weight:400;color:var(--muted);
-  margin-bottom:28px;line-height:1.5;
-  opacity:0;animation:fadeUp .7s .3s cubic-bezier(.4,0,.2,1) forwards;
-}
-.hero-desc{
-  font-size:.95rem;color:var(--muted);max-width:460px;
-  line-height:1.8;margin-bottom:40px;
-  opacity:0;animation:fadeUp .7s .4s cubic-bezier(.4,0,.2,1) forwards;
-}
-.hero-badges{
-  display:flex;flex-wrap:wrap;gap:8px;margin-bottom:40px;
-  opacity:0;animation:fadeUp .7s .5s cubic-bezier(.4,0,.2,1) forwards;
-}
-.badge{
-  font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.06em;
-  padding:4px 12px;border-radius:100px;
-  border:1px solid var(--warm);color:var(--muted);
-  background:var(--cream);
-  transition:background .35s,border-color .35s,color .35s;
-}
-.hero-actions{
-  display:flex;gap:16px;flex-wrap:wrap;
-  opacity:0;animation:fadeUp .7s .6s cubic-bezier(.4,0,.2,1) forwards;
-}
-.btn-primary{
-  display:inline-flex;align-items:center;gap:8px;
-  background:var(--forest);color:#fff;
-  padding:13px 28px;border-radius:4px;
-  font-size:.85rem;font-weight:500;letter-spacing:.04em;
-  text-decoration:none;transition:background .25s,transform .2s;
-}
-.btn-primary:hover{background:var(--forest2);transform:translateY(-1px)}
-.btn-outline{
-  display:inline-flex;align-items:center;gap:8px;
-  border:1.5px solid var(--forest);color:var(--forest);
-  padding:12px 24px;border-radius:4px;
-  font-size:.85rem;font-weight:500;letter-spacing:.04em;
-  text-decoration:none;transition:all .25s;
-}
-.btn-outline:hover{background:var(--forest);color:#fff;transform:translateY(-1px)}
-
-/* ── HERO-LEFT new class system ─────────────────────────────────── */
-.rule10{width:48px;height:3px;background:var(--gold);border-radius:2px;margin:14px 0 18px;
-  opacity:0;animation:fadeUp .6s .28s cubic-bezier(.4,0,.2,1) forwards}
-.sub{font-size:1rem;font-weight:400;color:var(--muted);line-height:1.5;margin-bottom:24px;
-  opacity:0;animation:fadeUp .7s .3s cubic-bezier(.4,0,.2,1) forwards}
-.desc{font-size:.95rem;color:var(--muted);max-width:460px;line-height:1.8;margin-bottom:32px;
-  opacity:0;animation:fadeUp .7s .38s cubic-bezier(.4,0,.2,1) forwards}
-.creds{display:flex;flex-direction:column;gap:8px;
-  opacity:0;animation:fadeUp .7s .45s cubic-bezier(.4,0,.2,1) forwards}
-.crow{display:flex;align-items:center;gap:12px}
-.ck{font-family:'JetBrains Mono',monospace;font-size:.62rem;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--gold);min-width:44px;flex-shrink:0}
-.cv{font-size:.82rem;color:var(--muted)}
-.acts{display:flex;gap:12px;flex-wrap:wrap;
-  opacity:0;animation:fadeUp .7s .55s cubic-bezier(.4,0,.2,1) forwards}
-.btn-p{display:inline-flex;align-items:center;gap:8px;background:var(--forest);color:#fff;
-  padding:13px 28px;border-radius:4px;font-size:.85rem;font-weight:500;letter-spacing:.04em;
-  text-decoration:none;transition:background .25s,transform .2s}
-.btn-p:hover{background:var(--forest2);transform:translateY(-1px)}
-.btn-o{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--forest);
-  color:var(--forest);padding:12px 24px;border-radius:4px;font-size:.85rem;font-weight:500;
-  letter-spacing:.04em;text-decoration:none;transition:all .25s}
-.btn-o:hover{background:var(--forest);color:#fff;transform:translateY(-1px)}
-.btn-g{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--gold);
-  color:var(--gold);padding:12px 24px;border-radius:4px;font-size:.85rem;font-weight:500;
-  letter-spacing:.04em;text-decoration:none;transition:all .25s}
-.btn-g:hover{background:var(--gold);color:#fff;transform:translateY(-1px)}
-
-/* Right panel — forest background, centred column layout */
-.hero-right{
-  background:var(--hero-panel);
-  display:flex;flex-direction:column;align-items:center;
-  padding:52px 36px 44px;position:relative;overflow:hidden;
-  transition:background .35s;
-  gap:0;
-}
-.hero-right::before{
-  content:'';position:absolute;inset:0;
-  background:radial-gradient(ellipse at 50% 80%,rgba(109,191,138,.08) 0%,transparent 60%),
-             radial-gradient(ellipse at 75% 15%,rgba(224,168,74,.06) 0%,transparent 50%);
-}
-
-/* Avatar with decorative gold ring + label — L1 portrait treatment */
-.hero-avatar-wrap{
-  position:relative;z-index:1;
-  display:flex;flex-direction:column;align-items:center;
-  margin-bottom:28px;
-  opacity:0;animation:fadeIn .8s .5s cubic-bezier(.4,0,.2,1) forwards;
-}
-.hero-avatar-ring{
-  width:152px;height:152px;border-radius:50%;
-  border:2px solid rgba(196,136,42,.48);
-  display:flex;align-items:center;justify-content:center;
-}
-.hero-avatar{
-  width:136px;height:136px;border-radius:50%;
-  border:3px solid rgba(255,255,255,.2);
-  background:var(--sage);
-  display:flex;align-items:center;justify-content:center;
-  font-family:'Bricolage Grotesque',sans-serif;font-size:3rem;color:#fff;
-  box-shadow:0 16px 52px rgba(0,0,0,.38);
-  overflow:hidden;
-  /* no margin-bottom here — label handles spacing */
-}
-.hero-avatar-label{
-  font-family:'JetBrains Mono',monospace;font-size:.95rem;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--gold);
-  margin-top:12px;text-align:center;
-}
-
-/* Stats grid */
-.hero-stats{
-  display:grid;grid-template-columns:1fr 1fr;gap:10px;
-  position:relative;z-index:1;width:100%;max-width:300px;
-  margin-bottom:16px;
-  opacity:0;animation:fadeIn .8s .7s cubic-bezier(.4,0,.2,1) forwards;
-}
-.stat-card{
-  background:rgba(255,255,255,.07);
-  border:1px solid rgba(255,255,255,.11);
-  border-radius:7px;padding:14px 10px;text-align:center;
-  transition:background .2s;
-}
-.stat-card:hover{background:rgba(255,255,255,.11)}
-.stat-num{
-  font-family:'Bricolage Grotesque',sans-serif;font-size:1.8rem;
-  color:#fff;line-height:1;margin-bottom:4px;
-}
-.stat-label{
-  font-family:'JetBrains Mono',monospace;font-size:.52rem;letter-spacing:.1em;
-  text-transform:uppercase;color:rgba(255,255,255,.44);
-}
-
-/* Research impact box */
-.hero-impact{
-  width:100%;max-width:300px;
-  position:relative;z-index:1;border-radius:8px;overflow:hidden;
-  background:rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.1);
-  margin-bottom:18px;
-  opacity:0;animation:fadeIn .8s .82s cubic-bezier(.4,0,.2,1) forwards;
-}
-.hero-impact-title{
-  font-family:'JetBrains Mono',monospace;font-size:.88rem;letter-spacing:.14em;
-  text-transform:uppercase;padding:10px 12px 9px;
-  color:var(--gold);border-bottom:1px solid rgba(255,255,255,.08);
-  font-weight:600;text-align:center;
-}
-.hero-impact-row{display:grid;grid-template-columns:1fr 1fr}
-.hero-impact-plat{padding:10px 12px}
-.hero-impact-plat+.hero-impact-plat{border-left:1px solid rgba(255,255,255,.08)}
-.hero-impact-platname{
-  font-family:'JetBrains Mono',monospace;font-size:.49rem;letter-spacing:.1em;
-  text-transform:uppercase;color:rgba(255,255,255,.38);
-  margin-bottom:6px;display:flex;align-items:center;gap:4px;
-}
-.hero-impact-dot{width:5px;height:5px;border-radius:50%;display:inline-block;flex-shrink:0}
-.hero-impact-dot.rg{background:#00CCBB}
-.hero-impact-dot.gs{background:#4285F4}
-.hero-impact-metrics{display:flex;flex-direction:column;gap:3px}
-.hero-impact-pm{display:flex;align-items:baseline;gap:4px}
-.hero-impact-pm-num{font-family:'Bricolage Grotesque',sans-serif;font-size:1.1rem;color:#fff;line-height:1}
-.hero-impact-pm-lbl{font-family:'JetBrains Mono',monospace;font-size:.44rem;letter-spacing:.07em;text-transform:uppercase;color:rgba(255,255,255,.33)}
-.hero-impact-link{
-  display:block;font-family:'JetBrains Mono',monospace;font-size:.44rem;
-  letter-spacing:.05em;text-decoration:none;margin-top:5px;padding:4px 0;
-  border-top:1px solid rgba(255,255,255,.06);color:rgba(255,255,255,.32);
-  transition:color .2s;
-}
-.hero-impact-link:hover{color:rgba(255,255,255,.62)}
-
-/* Social icons row */
-.hero-links{
-  display:flex;gap:10px;align-items:center;
-  position:relative;z-index:1;
-  opacity:0;animation:fadeIn .8s .96s cubic-bezier(.4,0,.2,1) forwards;
-}
-.hero-links a{
-  width:34px;height:34px;border-radius:50%;
-  border:1.5px solid rgba(255,255,255,.18);
-  display:flex;align-items:center;justify-content:center;
-  color:rgba(255,255,255,.5);text-decoration:none;
-  font-family:'JetBrains Mono',monospace;font-size:.6rem;font-weight:700;
-  transition:border-color .2s,color .2s,background .2s;
-}
-.hero-links a:hover{border-color:var(--gold);color:#fff;background:rgba(196,136,42,.15)}
-.hero-links a svg{width:13px;height:13px;fill:currentColor}
 
 /* ── SECTIONS (redesigned middle) ───────────────────────────────── */
 section{padding:80px 32px}
@@ -397,8 +264,6 @@ section{padding:80px 32px}
 .section-divider{width:48px;height:3px;background:var(--gold);border-radius:2px;margin:18px 0 36px}
 #about,#teaching,#skills{background:var(--bg2);transition:background .35s}
 #research,#experience{background:var(--bg);transition:background .35s}
-.lead p{font-size:1rem;color:var(--muted);line-height:1.85;margin-bottom:16px}
-.lead strong{color:var(--forest);font-weight:600}
 .sub-h{font-family:'Bricolage Grotesque',sans-serif;font-size:1.2rem;font-weight:700;letter-spacing:.01em;color:var(--gold);margin:44px 0 14px;padding-left:12px;border-left:3px solid var(--gold);line-height:1.3}
 .pills{display:flex;flex-wrap:wrap;gap:8px}
 .pill{font-size:.8rem;padding:5px 13px;border-radius:100px;background:var(--pill-bg);color:var(--pill-c);border:1px solid var(--warm)}
@@ -430,6 +295,30 @@ details.block{margin-top:22px;padding:14px 18px;border:1px solid var(--card-bdr)
 .skill-list{display:grid;grid-template-columns:170px 1fr;gap:10px 24px;font-size:.9rem}
 .skill-list dt{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);padding-top:3px}
 .skill-list dd{color:var(--muted);line-height:1.65}
+/* ── ABOUT: introduction ─────────────────────────────────────────── */
+.ab p,.ab-list li{font-size:1rem;line-height:1.75;color:var(--muted);text-wrap:pretty}
+.ab strong{color:var(--forest);font-weight:600}
+.ab h3{font-family:'Bricolage Grotesque',sans-serif;font-size:1.08rem;font-weight:700;color:var(--forest);line-height:1.35}
+.ab-ico{flex:none;width:36px;height:36px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center}
+.ab-ico svg{width:17px;height:17px;fill:none;stroke:var(--gold);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ab-list{list-style:none;display:grid;gap:8px}
+.ab-list li{position:relative;padding-left:20px}
+.ab-list li::before{content:"";position:absolute;left:3px;top:.72em;width:6px;height:6px;border-radius:50%;background:var(--gold)}
+.ab-card{background:var(--card-bg);border:1px solid var(--card-bdr);border-radius:8px;transition:background .35s,border-color .35s}
+#about .section-divider{margin:14px 0 24px}
+.ab p,.ab-list li{font-size:.94rem;line-height:1.62}
+.ab h3{font-size:1rem}
+.ab-ico{width:32px;height:32px}.ab-ico svg{width:15px;height:15px}
+.ab-list{gap:5px}.ab-list li{padding-left:18px}.ab-list li::before{top:.62em}
+.ab-r{position:relative;display:grid;grid-template-columns:32px minmax(0,1fr);gap:18px;padding-bottom:16px}
+.ab-r:last-child{padding-bottom:0}
+.ab-r:not(:last-child)::before{content:"";position:absolute;left:15px;top:32px;bottom:0;width:2px;background:var(--gold)}
+.ab-r p{padding-top:3px}
+/* one bullet per degree, teaching role and job */
+#about .entry,#teaching .entry,#experience .entry{position:relative;padding:18px 0 18px 26px}
+#about .entry::before,#teaching .entry::before,#experience .entry::before{content:"";position:absolute;left:3px;top:calc(18px + .75rem - 4.5px);width:9px;height:9px;border-radius:50%;background:var(--gold)}
+#about .e-title,#teaching .e-title,#experience .e-title{font-size:1rem;font-weight:600}
+#about .e-meta,#teaching .e-meta,#experience .e-meta{font-size:.92rem;margin-top:4px;text-wrap:pretty}
 @media(max-width:600px){
   section{padding:60px 20px}
   .e-row{flex-direction:column;gap:2px}
@@ -533,9 +422,6 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
   --nav-bg:rgba(251,249,244,.96);--nav-bdr:#DDD6C6;--toggle-bg:#DDD6C6;--toggle-knob:#1D4A35;--shadow:0 2px 14px rgba(20,35,28,.08);
 }
 [data-theme="light"] body{font-weight:400}
-[data-theme="light"] .hero-right{--gold:#F0BE68}
-[data-theme="light"] .stat-label,[data-theme="light"] .hero-impact-platname,[data-theme="light"] .hero-impact-pm-lbl,[data-theme="light"] .hero-impact-link{color:rgba(255,255,255,.86)}
-[data-theme="light"] .hero-links a{color:#fff;border-color:rgba(255,255,255,.5)}
 [data-theme="light"] .ct-field label{color:#1A1915}
 [data-theme="light"] footer{color:rgba(255,255,255,.84)}
 [data-theme="light"] footer a{color:#fff}
@@ -547,14 +433,10 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 .reveal.visible{opacity:1;transform:translateY(0)}
 /* ── RESPONSIVE ─────────────────────────────────────────────────── */
 @media(max-width:900px){
-  #hero{grid-template-columns:1fr;min-height:auto}
-  .hero-right{order:2;padding:52px 32px 52px;min-height:auto;gap:0}
-  .hero-left{order:1;padding:60px 32px 48px}
   .nav-links{display:none}
   .hamburger{display:flex}
 }
 @media(max-width:600px){
-  .hero-stats{grid-template-columns:1fr 1fr}
   section{padding:72px 20px}
 }
 </style>
@@ -609,86 +491,56 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
   <a href="#contact" onclick="closeMenu()">Contact</a>
 </div>
 
-<!-- ── HERO ─────────────────────────────────────────────────────── -->
+<!-- ── HERO ── -->
 <section id="hero">
-  <div class="hero-left">
-    <h1 class="hero-name">David <em>Atinga</em></h1>
-    <div class="rule10"></div>
-    <div class="sub">Agricultural &amp; Development Economics &nbsp;·&nbsp; M&amp;E &nbsp;·&nbsp; Impact Evaluation</div>
-    <p class="desc">I grew up in farming communities in Northern Ghana, trained in Ghana and Japan, and now live in Minnesota, USA. I use economic methods to study how climate, policy and technology affect household welfare and rural livelihoods.</p>
-    <div class="creds" style="margin-bottom:24px">
-      <div class="crow"><span class="ck">Field</span><span class="cv">Economics &nbsp;·&nbsp; Agricultural Economics &nbsp;·&nbsp; Development Studies</span></div>
-      <div class="crow"><span class="ck">Focus</span><span class="cv">Food security &nbsp;·&nbsp; Technology adoption &nbsp;·&nbsp; Climate variability &nbsp;·&nbsp; Rural livelihoods</span></div>
-    </div>
-    <div class="acts">
-      <a class="btn-p" href="./resume.pdf" target="_blank">↓ Download CV</a>
-      <a class="btn-o" href="#research">View Research →</a>
-      <a class="btn-g" href="#contact">Get in Touch</a>
-    </div>
-  </div>
-
-  <div class="hero-right">
-    <!-- Avatar with decorative gold ring + label, L1 Portrait Centre -->
-    <div class="hero-avatar-wrap">
-      <div class="hero-avatar-ring">
-        <div class="hero-avatar" id="avatarWrap">
-          <img id="avatarImg" src="./photo.jpg" alt="David Atinga"
-            style="width:100%;height:100%;border-radius:50%;object-fit:cover;display:block"
-            onerror="this.src='./photo.png';this.onerror=function(){this.style.display='none';document.getElementById('avatarFallback').style.display='flex';}"/>
-          <span id="avatarFallback"
-            style="display:none;width:100%;height:100%;align-items:center;justify-content:center;font-family:'Bricolage Grotesque',sans-serif;font-size:3rem;color:#fff">DA</span>
+  <div class="hx">
+    <div class="hx-main">
+      <div class="hx-text">
+        <div><h1 class="hx-name">David <em>Atinga</em></h1>
+        <div class="hx-rule"></div>
+        <p class="hx-sub">Agricultural &amp; Development Economics &nbsp;·&nbsp; M&amp;E &nbsp;·&nbsp; Impact Evaluation</p></div>
+        <div class="hx-boxes hx-link">
+          <div class="hx-box"><span class="hx-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20c.8-4 3.700-6 7.500-6s6.700 2 7.500 6"/></svg></span><p class="hx-desc">I grew up in farming communities in Northern Ghana, trained in Ghana and Japan, and now live in Minnesota, USA. I use economic methods to study how climate, policy and technology affect household welfare and rural livelihoods.</p></div>
+          <div class="hx-box"><span class="hx-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4zM7 11v5c3 2 7 2 10 0v-5"/></svg></span><div><h2 class="hx-k">Field</h2><p class="hx-v"><span>Economics</span> <span>Agricultural Economics</span> <span>Development Studies</span></p></div></div>
+          <div class="hx-box"><span class="hx-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.500"/></svg></span><div><h2 class="hx-k">Focus</h2><p class="hx-v"><span>Food security</span> <span>Technology adoption</span> <span>Climate variability</span> <span>Rural livelihoods</span></p></div></div>
+        </div>
+        <div class="hx-acts">
+          <a href="./resume.pdf" target="_blank" rel="noopener">↓ Download CV</a>
+          <a href="#research">View Research →</a>
+          <a href="#contact">Get in Touch</a>
         </div>
       </div>
-      <div class="hero-avatar-label">David Atinga</div>
-    </div>
-
-    <!-- 2×2 Stats -->
-    <div class="hero-stats">
-      <div class="stat-card">
-        <div class="stat-num">10+</div>
-        <div class="stat-label">Years Research</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">5</div>
-        <div class="stat-label">Publications</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">500+</div>
-        <div class="stat-label">Villages Surveyed</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-num">4+</div>
-        <div class="stat-label">Working Papers</div>
-      </div>
-    </div>
-
-    <!-- Research Impact box -->
-    <div class="hero-impact">
-      <div class="hero-impact-title">Research Impact</div>
-      <div class="hero-impact-row">
-        <div class="hero-impact-plat">
-          <div class="hero-impact-platname"><span class="hero-impact-dot rg"></span>ResearchGate</div>
-          <div class="hero-impact-metrics">
-            <div class="hero-impact-pm"><span class="hero-impact-pm-num">57</span><span class="hero-impact-pm-lbl">RG Score</span></div>
-            <div class="hero-impact-pm"><span class="hero-impact-pm-num">755</span><span class="hero-impact-pm-lbl">Reads</span></div>
-            <div class="hero-impact-pm"><span class="hero-impact-pm-num">104</span><span class="hero-impact-pm-lbl">Citations</span></div>
+      <div class="hp">
+        <div class="hp-id">
+          <div class="hx-photo"><img src="./photo.jpg" alt="David Atinga" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.src='./photo.png'"/><span aria-hidden="true">DA</span></div>
+          <div class="hp-name">David Atinga</div>
+        </div>
+        <div class="hp-stats">
+          <div><b>10+</b><span>Years Research</span></div>
+          <div><b>5</b><span>Publications</span></div>
+          <div><b>500+</b><span>Villages Surveyed</span></div>
+          <div><b>4+</b><span>Working Papers</span></div>
+        </div>
+        <div class="hp-imp">
+          <h2>Research Impact</h2>
+          <div class="hp-cols">
+            <div class="hp-plat">
+              <h3><i class="rg"></i>ResearchGate</h3>
+              <p><b>57</b><span>RG Score</span></p>
+              <p><b>755</b><span>Reads</span></p>
+              <p><b>104</b><span>Citations</span></p>
+              <a href="https://www.researchgate.net/profile/David-Atinga" target="_blank" rel="noopener">researchgate.net ↗</a>
+            </div>
+            <div class="hp-plat">
+              <h3><i class="gs"></i>Google Scholar</h3>
+              <p><b>144</b><span>Citations</span></p>
+              <p><b>4</b><span>H-Index</span></p>
+              <p><b>4</b><span>I10-Index</span></p>
+              <a href="https://scholar.google.com/citations?user=jdGp7Q4AAAAJ&amp;hl=en" target="_blank" rel="noopener">scholar.google.com ↗</a>
+            </div>
           </div>
-          <a class="hero-impact-link" href="https://www.researchgate.net/profile/David-Atinga" target="_blank" rel="noopener">researchgate.net ↗</a>
         </div>
-        <div class="hero-impact-plat">
-          <div class="hero-impact-platname"><span class="hero-impact-dot gs"></span>Google Scholar</div>
-          <div class="hero-impact-metrics">
-            <div class="hero-impact-pm"><span class="hero-impact-pm-num">136</span><span class="hero-impact-pm-lbl">Citations</span></div>
-            <div class="hero-impact-pm"><span class="hero-impact-pm-num">4</span><span class="hero-impact-pm-lbl">H-Index</span></div>
-            <div class="hero-impact-pm"><span class="hero-impact-pm-num">4</span><span class="hero-impact-pm-lbl">I10-Index</span></div>
-          </div>
-          <a class="hero-impact-link" href="https://scholar.google.com/citations?user=jdGp7Q4AAAAJ&hl=en" target="_blank" rel="noopener">scholar.google.com ↗</a>
-        </div>
-      </div>
-    </div>
-
-    <!-- Social icons -->
-    <div class="hero-links">
+        <div class="hx-links">
       <a href="mailto:atingad@gmail.com" title="Email" aria-label="Email">
         <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
       </a>
@@ -701,12 +553,11 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
         <svg viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.387-1.333-1.757-1.333-1.757-1.089-.745.083-.729.083-.729 1.205.084 1.84 1.236 1.84 1.236 1.07 1.835 2.807 1.305 3.492.998.108-.775.418-1.305.762-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
       </a>
       <a href="https://scholar.google.com/citations?user=jdGp7Q4AAAAJ&hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar">GS</a>
+        </div>
+      </div>
     </div>
   </div>
-
-
 </section>
-
 
 <!-- ── ABOUT ────────────────────────────────────────────────────── -->
 <section id="about">
@@ -714,11 +565,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
     <div class="section-label">About</div>
     <h2 class="section-title">Applied economist and development researcher</h2>
     <div class="section-divider"></div>
-    <div class="lead">
-      <p>I am an applied economist working on agriculture, climate and food security in Sub-Saharan Africa. I received my <strong>PhD in Economics from the University of Tokyo</strong> in 2024 as a MEXT (Japanese Government) scholar.</p>
-      <p>My research asks how weather shocks shape farm households’ decisions: whether they keep using improved technologies they have adopted, how much they invest in their farms, and what follows for harvests and food security. I link household panel surveys to satellite climate data.</p>
-      <p>I have designed and led household surveys in northern Ghana for more than ten years, including a 108-village panel with a field team of more than 30. I have worked on programs and evaluations with JICA, JIRCAS, USAID, FAO, IFPRI, IITA/CGIAR and a World Bank-supported project at COCOBOD, and have written research proposals for development partners. I have also consulted ministry staff, regional agriculture directors, businesses and donors, and presented findings to Ghana’s Ministry of Food and Agriculture.</p>
-    </div>
+    <div class="ab"><div class="ab-r"><span class="ab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 9l9-4 9 4-9 4zM7 11v5c3 2 7 2 10 0v-5"/></svg></span><p>I am an applied economist working on agriculture, climate and food security in Sub-Saharan Africa. I received my <strong>PhD in Economics from the University of Tokyo</strong> in 2024 as a MEXT (Japanese Government) scholar.</p></div><div class="ab-r"><span class="ab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l3-4 3 2 5-6"/></svg></span><p>My research asks how weather shocks shape farm households’ decisions: whether they keep using improved technologies they have adopted, how much they invest in their farms, and what follows for harvests and food security. I link household panel surveys to satellite climate data.</p></div><div class="ab-r"><span class="ab-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5H6v15h12V5h-2M9 3.500h6v3H9zM9 11h6M9 15h6"/></svg></span><p>I have designed and led household surveys in northern Ghana for more than ten years, including a 108-village panel with a field team of more than 30. I have worked on programs and evaluations with JICA, JIRCAS, USAID, FAO, IFPRI, IITA/CGIAR and a World Bank-supported project at COCOBOD, and have written research proposals for development partners. I have also consulted ministry staff, regional agriculture directors, businesses and donors, and presented findings to Ghana’s Ministry of Food and Agriculture.</p></div></div>
     <div class="sub-h">Research interests</div>
     <div class="pills">
       <span class="pill">Agricultural transformation</span>
