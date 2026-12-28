@@ -304,6 +304,29 @@ details.block{margin-top:22px;padding:14px 18px;border:1px solid var(--card-bdr)
   .skill-list{grid-template-columns:1fr;gap:2px}
   .skill-list dd{margin-bottom:12px}
 }
+/* ── RESEARCH: expandable box ─────────────────────────────────────── */
+.rp{margin-top:44px;border:1px solid var(--card-bdr);border-radius:10px;background:var(--card-bg);box-shadow:var(--shadow);overflow:hidden}
+.rp>summary{display:flex;align-items:center;gap:16px;padding:16px 20px;font-family:'DM Sans',system-ui,sans-serif;letter-spacing:0;text-transform:none;color:var(--text);transition:background .2s}
+.rp>summary::before,.rp[open]>summary::before{content:none}
+.rp>summary:hover{background:var(--nav-tint);color:var(--text)}
+.rp>summary:focus-visible{outline:2px solid var(--gold);outline-offset:-3px;border-radius:10px}
+.rp-ico{flex:none;width:38px;height:38px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center}
+.rp svg{fill:none;stroke:var(--gold);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.rp-ico svg{width:18px;height:18px}
+.rp-t{flex:1;min-width:0}
+.rp-t b{display:block;font-size:.95rem;font-weight:600;letter-spacing:.05em;line-height:1.4;text-transform:uppercase;color:var(--gold)}
+.rp-t small{display:block;margin-top:2px;font-size:.875rem;font-weight:400;line-height:1.5;color:var(--muted)}
+.rp-x{flex:none;display:grid}.rp-x svg{width:22px;height:22px;transition:transform .25s ease}
+.rp[open] .rp-x svg{transform:rotate(180deg)}
+.rp-in{padding:4px 24px 24px;border-top:1px solid var(--warm);animation:fadeIn .3s ease}
+.rp-in h3{font-family:'Bricolage Grotesque',sans-serif;font-size:1.05rem;font-weight:700;line-height:1.35;color:var(--forest);margin:20px 0 6px}
+.rp-in ul{list-style:none;padding:0}
+.rp-in li{position:relative;padding:7px 0 7px 22px;font-size:.92rem;line-height:1.6;color:var(--muted);text-wrap:pretty}
+.rp-in li::before{content:"";position:absolute;left:3px;top:calc(7px + .8em - 3.5px);width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.rp-in li b{display:block;font-weight:500;color:var(--text)}.rp-in li span{display:block}
+@media(max-width:600px){.rp>summary{gap:12px;padding:15px 14px}.rp-t b{font-size:.88rem;letter-spacing:.03em}.rp-in{padding:2px 16px 18px}}
+@media(prefers-reduced-motion:reduce){.rp-x svg{transition:none}.rp-in{animation:none}}
+[data-theme="light"] .rp{border-color:#F0F0EE;box-shadow:0 3px 18px rgba(0,0,0,.09)}[data-theme="light"] .rp-t b{font-weight:700}
 /* ── CONTACT ─────────────────────────────────────────────────────── */
 :root{--btn-ink:#fff;--panel:#1D4A35;--panel-ink:#fff;--panel-soft:rgba(255,255,255,.8);--ct-gold:#8F5F14;--ct-ph:#6B6B62;--ct-line:#C2BAA8}
 [data-theme="dark"]{--btn-ink:#0E1F16;--panel:#16291F;--panel-ink:#EEEEF0;--panel-soft:rgba(238,238,240,.76);--ct-gold:#E0A84A;--ct-ph:#8A8A98;--ct-line:#3C3C44}
@@ -413,6 +436,7 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
 [data-theme="light"] .hp .hx-links a:hover{border-color:var(--ct-gold);color:var(--ct-gold)}
 [data-theme="light"] .hx-box,[data-theme="light"] .ct-box,[data-theme="light"] .hp,[data-theme="light"] .ct-card{border-color:#F0F0EE;box-shadow:0 3px 18px rgba(0,0,0,.09)}
 [data-theme="light"] section:not(#hero){border-top:16px solid #E4E5E5}
+[data-theme="dark"] section:not(#hero){border-top:16px solid #2B2B31}
 
 /* light mode: green writing, icons and lines made bolder */
 [data-theme="light"] .e-date,[data-theme="light"] .e-link,[data-theme="light"] details>summary,[data-theme="light"] .skill-list dt,[data-theme="light"] .e-meta em,[data-theme="light"] .e-meta a,[data-theme="light"] .more a,[data-theme="light"] .aw-list a{font-weight:600}
@@ -676,19 +700,30 @@ footer a:hover{color:#fff;text-decoration:underline;text-underline-offset:3px}
       </div>
     </div>
 
-    <div class="sub-h">Working papers</div>
-    <div class="entry"><div class="e-title">Weather shocks and household food security: Disaggregated impacts on food share, dietary diversity and consumption by source</div></div>
-    <div class="entry"><div class="e-title">Climate change and employment dynamics: Sectoral transitions in East and West Africa</div></div>
-    <div class="entry"><div class="e-title">Farmer knowledge, climate perceptions and regenerative agricultural practices in Ghana</div></div>
-    <div class="entry"><div class="e-title">Sustainable agricultural practices and carbon dioxide concentration in Ghana</div></div>
-
-    <details class="block">
-      <summary>Research in progress and presentations</summary>
-      <div class="more">
+    <details class="rp">
+      <summary>
+        <span class="rp-ico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h7M9 8h3"/></svg></span>
+        <span class="rp-t"><b>Research in progress and presentations</b><small>4 working papers, 2 projects and 3 presentations</small></span>
+        <span class="rp-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></span>
+      </summary>
+      <div class="rp-in">
+        <h3>Working papers</h3>
         <ul>
-          <li><strong>Rice Green Revolution in Sub-Saharan Africa's rainfed agroecologies:</strong> long-term impact and spatial spillover effects on production knowledge and capabilities.</li>
-          <li><strong>Weather shocks, market access and the structural change of agriculture in Ethiopia, Nigeria and Uganda:</strong> LSMS-ISA panels (90,000+ household observations) linked to CHIRPS, ERA5-Land, TerraClimate, MODIS NDVI, VIIRS night-time lights, WFP food prices and ACLED conflict data.</li>
-          <li><strong>Presentations:</strong> All African Symposium on Climate Change Adaptation, ICCIRP (2023); 7th African Conference of Agricultural Economists, AAAE (2023); 11th Asian Society of Agricultural Economists International Conference (2022).</li>
+          <li><b>Weather shocks and household food security: Disaggregated impacts on food share, dietary diversity and consumption by source</b></li>
+          <li><b>Climate change and employment dynamics: Sectoral transitions in East and West Africa</b></li>
+          <li><b>Farmer knowledge, climate perceptions and regenerative agricultural practices in Ghana</b></li>
+          <li><b>Sustainable agricultural practices and carbon dioxide concentration in Ghana</b></li>
+        </ul>
+        <h3>Research in progress</h3>
+        <ul>
+          <li><b>Rice Green Revolution in Sub-Saharan Africa's rainfed agroecologies</b><span>Long-term impact and spatial spillover effects on production knowledge and capabilities.</span></li>
+          <li><b>Weather shocks, market access and the structural change of agriculture in Ethiopia, Nigeria and Uganda</b><span>LSMS-ISA panels (90,000+ household observations) linked to CHIRPS, ERA5-Land, TerraClimate, MODIS NDVI, VIIRS night-time lights, WFP food prices and ACLED conflict data.</span></li>
+        </ul>
+        <h3>Presentations</h3>
+        <ul>
+          <li>All African Symposium on Climate Change Adaptation, ICCIRP (2023)</li>
+          <li>7th African Conference of Agricultural Economists, AAAE (2023)</li>
+          <li>11th Asian Society of Agricultural Economists International Conference (2022)</li>
         </ul>
       </div>
     </details>
